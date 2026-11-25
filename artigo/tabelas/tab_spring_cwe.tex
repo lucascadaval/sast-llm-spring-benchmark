@@ -1,0 +1,24 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Resultados por CWE no conjunto Spring Boot (condições S e L)}\label{tab-spring-cwe}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{CWE} & \textbf{CodeQL} & \textbf{FindSecBugs} & \textbf{Semgrep} & \textbf{SonarQube} & \textbf{Claude} & \textbf{DeepSeek} & \textbf{Gemini} & \textbf{GPT} \\ \hline
+CWE-89 & 2/0 & 1/0 & 1/0 & 2/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-22 & 1/0 & 2/2 & 0/0 & 0/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-79 & 2/0 & 1/1 & 0/0 & 0/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-502 & 2/1 & 2/1 & 1/1 & 0/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-918 & 1/1 & 1/1 & 0/0 & 0/0 & 2/1 & 2/0 & 2/0 & 2/2 \\ \hline
+CWE-639 & 0/0 & 0/0 & 0/0 & 0/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-862 & 0/0 & 0/0 & 0/0 & 0/0 & 2/0 & 2/0 & 2/0 & 1/0 \\ \hline
+CWE-915 & 0/0 & 2/1 & 0/0 & 2/1 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-942 & 0/0 & 1/1 & 0/0 & 1/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+CWE-347 & 0/0 & 0/0 & 0/0 & 0/0 & 2/0 & 2/0 & 2/0 & 2/0 \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Cada célula: casos vulneráveis detectados (de 2) / gêmeos corrigidos marcados como vulneráveis (de 2). CodeQL: conjunto \texttt{security-extended}, com alertas idênticos aos do \texttt{code-scanning}. LLMs na condição L, decisão por maioria.}
+\end{table}

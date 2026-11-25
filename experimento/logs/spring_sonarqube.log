@@ -1,0 +1,233 @@
+d0b41355a174cf06dbc84278c93c380e5b3382d335193c95223c38de323a9960
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+20:50:47.766 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+20:50:47.769 INFO  Project root configuration file: NONE
+20:50:47.784 INFO  SonarScanner CLI 8.3.1.16491
+20:50:47.803 INFO  Linux 6.10.14-linuxkit amd64
+20:50:48.948 INFO  Communicating with SonarQube Community Build 26.10.0.133078
+20:50:48.950 INFO  JRE provisioning: os[linux], arch[x86_64]
+20:50:51.566 INFO  Starting SonarScanner Engine...
+20:50:51.566 INFO  Java 21.0.12.1 Eclipse Adoptium (64-bit)
+20:50:53.036 INFO  Load global settings
+20:50:53.273 INFO  Load global settings (done) | time=235ms
+20:50:53.278 INFO  Server id: 147B411E-AaGoU86tcJdclEwd38Xa
+20:50:53.321 INFO  Loading required plugins
+20:50:53.322 INFO  Load plugins index
+20:50:53.345 INFO  Load plugins index (done) | time=23ms
+20:50:53.346 INFO  Load/download plugins
+20:50:53.608 INFO  Load/download plugins (done) | time=261ms
+20:50:54.026 INFO  Load project settings for component key: 'spring-app-a'
+20:50:54.044 INFO  Load project settings for component key: 'spring-app-a' (done) | time=17ms
+20:50:54.067 INFO  Process project properties
+20:50:54.085 INFO  Process project properties (done) | time=18ms
+20:50:54.100 INFO  Project key: spring-app-a
+20:50:54.100 INFO  Base dir: /app
+20:50:54.100 INFO  Working dir: /tmp/.scannerwork
+20:50:54.156 INFO  Load quality profiles
+20:50:54.203 INFO  Load quality profiles (done) | time=47ms
+20:50:54.266 INFO  Load active rules
+20:50:54.519 INFO  Load active rules (done) | time=252ms
+20:50:54.541 INFO  Load analysis cache
+20:50:54.557 INFO  Load analysis cache (404) | time=15ms
+20:50:54.699 INFO  Preprocessing files...
+20:50:54.798 INFO  1 language detected in 34 preprocessed files (done) | time=98ms
+20:50:54.808 INFO  Loading plugins for detected languages
+20:50:54.809 INFO  Load/download plugins
+20:50:54.967 INFO  Load/download plugins (done) | time=156ms
+20:50:55.185 INFO  Load project repositories
+20:50:55.269 INFO  Load project repositories (done) | time=85ms
+20:50:55.312 INFO  Indexing files...
+20:50:55.312 INFO  Project configuration:
+20:50:55.325 INFO  34 files indexed (done) | time=13ms
+20:50:55.326 INFO  Quality profile for java: Sonar way core
+20:50:55.326 INFO  ------------- Run sensors on module spring-app-a
+20:50:55.432 INFO  Load metrics repository
+20:50:55.477 INFO  Load metrics repository (done) | time=47ms
+20:50:56.327 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+20:50:56.340 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=13ms
+20:50:56.340 INFO  Sensor JavaSensor [java]
+20:50:56.392 INFO  Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+20:50:56.394 INFO  Using ECJ batch to parse 34 Main java source files with batch size 156 KB.
+20:50:56.685 INFO  Starting batch processing.
+20:50:57.240 INFO  The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+20:51:00.167 INFO  100% analyzed
+20:51:00.168 INFO  Batch processing: Done.
+20:51:00.171 INFO  Did not optimize analysis for any files, performed a full analysis for all 34 files.
+20:51:00.173 INFO  No "Test" source files to scan.
+20:51:00.173 INFO  No "Generated" source files to scan.
+20:51:00.179 INFO  Sensor JavaSensor [java] (done) | time=3838ms
+20:51:00.180 INFO  Sensor JaCoCo XML Report Importer [jacoco]
+20:51:00.184 INFO  'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+20:51:00.185 INFO  No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+20:51:00.185 INFO  Sensor JaCoCo XML Report Importer [jacoco] (done) | time=6ms
+20:51:00.185 INFO  Sensor IaC hadolint report Sensor [iac]
+20:51:00.186 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+20:51:00.186 INFO  Sensor Java Config Sensor [iac]
+20:51:00.187 INFO  There are no files to be analyzed for the Java language
+20:51:00.187 INFO  Sensor Java Config Sensor [iac] (done) | time=0ms
+20:51:00.187 INFO  Sensor IaC Docker Sensor [iac]
+20:51:00.194 INFO  There are no files to be analyzed for the Docker language
+20:51:00.194 INFO  Sensor IaC Docker Sensor [iac] (done) | time=6ms
+20:51:00.194 INFO  Sensor SurefireSensor [java]
+20:51:00.195 INFO  parsing [/app/target/surefire-reports]
+20:51:00.195 INFO  Sensor SurefireSensor [java] (done) | time=0ms
+20:51:00.195 INFO  Sensor TextAndSecretsSensor [text]
+20:51:00.227 INFO  Available processors: 10
+20:51:00.227 INFO  Using 10 threads for analysis.
+20:51:00.545 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+20:51:00.573 INFO  Start fetching files for the text and secrets analysis
+20:51:00.611 INFO  Using Git CLI to retrieve dirty files
+20:51:00.640 WARN  Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+20:51:00.641 INFO  Starting the text and secrets analysis
+20:51:00.643 INFO  34 source files to be analyzed for the text and secrets analysis
+20:51:00.860 INFO  34/34 source files have been analyzed for the text and secrets analysis
+20:51:00.866 INFO  Sensor TextAndSecretsSensor [text] (done) | time=671ms
+20:51:00.874 INFO  ------------- Run sensors on project
+20:51:01.216 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+20:51:01.220 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=5ms
+20:51:01.220 INFO  Sensor IaC Project Sensor [iac]
+20:51:01.234 INFO  Sensor IaC Project Sensor [iac] (done) | time=13ms
+20:51:01.235 INFO  Sensor JavaProjectSensor [java]
+20:51:01.239 INFO  Sensor JavaProjectSensor [java] (done) | time=4ms
+20:51:01.239 INFO  Sensor Zero Coverage Sensor
+20:51:01.258 INFO  Sensor Zero Coverage Sensor (done) | time=17ms
+20:51:01.258 INFO  Sensor Java CPD Block Indexer
+20:51:01.309 INFO  Sensor Java CPD Block Indexer (done) | time=52ms
+20:51:01.310 INFO  ------------- Gather SCA dependencies on project
+20:51:01.337 INFO  Dependency analysis skipped
+20:51:01.337 INFO  SCM Publisher is disabled
+20:51:01.343 INFO  CPD Executor 19 files had no CPD blocks
+20:51:01.344 INFO  CPD Executor Calculating CPD for 15 files
+20:51:01.357 INFO  CPD Executor CPD calculation finished (done) | time=12ms
+20:51:01.473 INFO  Analysis report generated in 102ms, dir size=213.1 kB
+20:51:01.511 INFO  Analysis report compressed in 35ms, zip size=77.5 kB
+20:51:01.655 INFO  Analysis report uploaded in 142ms
+20:51:01.658 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://host.docker.internal:9877/dashboard?id=spring-app-a
+20:51:01.659 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+20:51:01.659 INFO  More about the report processing at http://host.docker.internal:9877/api/ce/task?id=762e04ef-1fa6-41a7-a54a-64c413e0c12f
+20:51:01.681 INFO  Analysis total time: 10.061 s
+20:51:01.712 INFO  SonarScanner Engine completed successfully
+20:51:01.723 INFO  EXECUTION SUCCESS
+20:51:01.726 INFO  Total time: 13.960s
+app-a: tarefa SUCCESS em 19s
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+20:51:06.941 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+20:51:06.947 INFO  Project root configuration file: NONE
+20:51:06.965 INFO  SonarScanner CLI 8.3.1.16491
+20:51:06.981 INFO  Linux 6.10.14-linuxkit amd64
+20:51:08.059 INFO  Communicating with SonarQube Community Build 26.10.0.133078
+20:51:08.061 INFO  JRE provisioning: os[linux], arch[x86_64]
+20:51:10.556 INFO  Starting SonarScanner Engine...
+20:51:10.556 INFO  Java 21.0.12.1 Eclipse Adoptium (64-bit)
+20:51:11.989 INFO  Load global settings
+20:51:12.213 INFO  Load global settings (done) | time=222ms
+20:51:12.218 INFO  Server id: 147B411E-AaGoU86tcJdclEwd38Xa
+20:51:12.257 INFO  Loading required plugins
+20:51:12.257 INFO  Load plugins index
+20:51:12.277 INFO  Load plugins index (done) | time=20ms
+20:51:12.278 INFO  Load/download plugins
+20:51:12.515 INFO  Load/download plugins (done) | time=236ms
+20:51:12.907 INFO  Load project settings for component key: 'spring-app-b'
+20:51:12.923 INFO  Load project settings for component key: 'spring-app-b' (done) | time=18ms
+20:51:12.948 INFO  Process project properties
+20:51:12.966 INFO  Process project properties (done) | time=18ms
+20:51:12.980 INFO  Project key: spring-app-b
+20:51:12.980 INFO  Base dir: /app
+20:51:12.980 INFO  Working dir: /tmp/.scannerwork
+20:51:13.045 INFO  Load quality profiles
+20:51:13.079 INFO  Load quality profiles (done) | time=34ms
+20:51:13.133 INFO  Load active rules
+20:51:13.364 INFO  Load active rules (done) | time=231ms
+20:51:13.382 INFO  Load analysis cache
+20:51:13.394 INFO  Load analysis cache (404) | time=11ms
+20:51:13.523 INFO  Preprocessing files...
+20:51:13.647 INFO  1 language detected in 34 preprocessed files (done) | time=122ms
+20:51:13.660 INFO  Loading plugins for detected languages
+20:51:13.661 INFO  Load/download plugins
+20:51:14.005 INFO  Load/download plugins (done) | time=344ms
+20:51:14.219 INFO  Load project repositories
+20:51:14.295 INFO  Load project repositories (done) | time=77ms
+20:51:14.336 INFO  Indexing files...
+20:51:14.337 INFO  Project configuration:
+20:51:14.349 INFO  34 files indexed (done) | time=12ms
+20:51:14.350 INFO  Quality profile for java: Sonar way core
+20:51:14.350 INFO  ------------- Run sensors on module spring-app-b
+20:51:14.452 INFO  Load metrics repository
+20:51:14.483 INFO  Load metrics repository (done) | time=33ms
+20:51:15.261 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+20:51:15.271 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=12ms
+20:51:15.271 INFO  Sensor JavaSensor [java]
+20:51:15.319 INFO  Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+20:51:15.320 INFO  Using ECJ batch to parse 34 Main java source files with batch size 156 KB.
+20:51:15.599 INFO  Starting batch processing.
+20:51:16.126 INFO  The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+20:51:18.386 INFO  100% analyzed
+20:51:18.387 INFO  Batch processing: Done.
+20:51:18.389 INFO  Did not optimize analysis for any files, performed a full analysis for all 34 files.
+20:51:18.391 INFO  No "Test" source files to scan.
+20:51:18.392 INFO  No "Generated" source files to scan.
+20:51:18.399 INFO  Sensor JavaSensor [java] (done) | time=3126ms
+20:51:18.399 INFO  Sensor JaCoCo XML Report Importer [jacoco]
+20:51:18.403 INFO  'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+20:51:18.404 INFO  No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+20:51:18.404 INFO  Sensor JaCoCo XML Report Importer [jacoco] (done) | time=6ms
+20:51:18.405 INFO  Sensor IaC hadolint report Sensor [iac]
+20:51:18.405 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+20:51:18.406 INFO  Sensor Java Config Sensor [iac]
+20:51:18.406 INFO  There are no files to be analyzed for the Java language
+20:51:18.407 INFO  Sensor Java Config Sensor [iac] (done) | time=0ms
+20:51:18.407 INFO  Sensor IaC Docker Sensor [iac]
+20:51:18.415 INFO  There are no files to be analyzed for the Docker language
+20:51:18.416 INFO  Sensor IaC Docker Sensor [iac] (done) | time=8ms
+20:51:18.416 INFO  Sensor SurefireSensor [java]
+20:51:18.416 INFO  parsing [/app/target/surefire-reports]
+20:51:18.417 INFO  Sensor SurefireSensor [java] (done) | time=2ms
+20:51:18.418 INFO  Sensor TextAndSecretsSensor [text]
+20:51:18.449 INFO  Available processors: 10
+20:51:18.449 INFO  Using 10 threads for analysis.
+20:51:18.753 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+20:51:18.784 INFO  Start fetching files for the text and secrets analysis
+20:51:18.821 INFO  Using Git CLI to retrieve dirty files
+20:51:18.850 WARN  Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+20:51:18.850 INFO  Starting the text and secrets analysis
+20:51:18.852 INFO  34 source files to be analyzed for the text and secrets analysis
+20:51:19.132 INFO  34/34 source files have been analyzed for the text and secrets analysis
+20:51:19.141 INFO  Sensor TextAndSecretsSensor [text] (done) | time=722ms
+20:51:19.150 INFO  ------------- Run sensors on project
+20:51:19.481 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+20:51:19.485 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=5ms
+20:51:19.485 INFO  Sensor IaC Project Sensor [iac]
+20:51:19.498 INFO  Sensor IaC Project Sensor [iac] (done) | time=11ms
+20:51:19.498 INFO  Sensor JavaProjectSensor [java]
+20:51:19.505 INFO  Sensor JavaProjectSensor [java] (done) | time=6ms
+20:51:19.505 INFO  Sensor Zero Coverage Sensor
+20:51:19.521 INFO  Sensor Zero Coverage Sensor (done) | time=16ms
+20:51:19.522 INFO  Sensor Java CPD Block Indexer
+20:51:19.572 INFO  Sensor Java CPD Block Indexer (done) | time=50ms
+20:51:19.572 INFO  ------------- Gather SCA dependencies on project
+20:51:19.598 INFO  Dependency analysis skipped
+20:51:19.598 INFO  SCM Publisher is disabled
+20:51:19.605 INFO  CPD Executor 17 files had no CPD blocks
+20:51:19.606 INFO  CPD Executor Calculating CPD for 17 files
+20:51:19.620 INFO  CPD Executor CPD calculation finished (done) | time=12ms
+20:51:19.731 INFO  Analysis report generated in 99ms, dir size=213.6 kB
+20:51:19.765 INFO  Analysis report compressed in 31ms, zip size=77.5 kB
+20:51:19.854 INFO  Analysis report uploaded in 88ms
+20:51:19.858 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://host.docker.internal:9877/dashboard?id=spring-app-b
+20:51:19.858 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+20:51:19.859 INFO  More about the report processing at http://host.docker.internal:9877/api/ce/task?id=06c84aa8-bc26-4c2d-b603-f76f8a1f9116
+20:51:19.883 INFO  Analysis total time: 9.273 s
+20:51:19.919 INFO  SonarScanner Engine completed successfully
+20:51:19.930 INFO  EXECUTION SUCCESS
+20:51:19.932 INFO  Total time: 12.991s
+app-b: tarefa SUCCESS em 17s

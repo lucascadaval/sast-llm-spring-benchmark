@@ -1,0 +1,217 @@
+{
+  "versao": "26.10.0.133078",
+  "issues": [
+    {
+      "key": "7d627237-8dad-4e06-b470-15838849a9e9",
+      "rule": "java:S5122",
+      "severity": "MAJOR",
+      "component": "spring-app-a:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java",
+      "project": "spring-app-a",
+      "line": 13,
+      "hash": "33f4089ace897a734e21cbbe1b0b4f38",
+      "textRange": {
+        "startLine": 13,
+        "endLine": 13,
+        "startOffset": 17,
+        "endOffset": 38
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure that enabling CORS is safe here.",
+      "effort": "4h",
+      "debt": "4h",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring",
+        "former-hotspot"
+      ],
+      "creationDate": "2026-11-04T20:50:54+0000",
+      "updateDate": "2026-11-04T20:50:54+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ceae37ae-a3fa-4f81-a4fb-aff1ae9f2760",
+      "rule": "java:S4684",
+      "severity": "CRITICAL",
+      "component": "spring-app-a:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java",
+      "project": "spring-app-a",
+      "line": 33,
+      "hash": "08549fb6ebd0bc8db017afdf5505a5b4",
+      "textRange": {
+        "startLine": 33,
+        "endLine": 33,
+        "startOffset": 72,
+        "endOffset": 79
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Replace this persistent entity with a simple POJO or DTO object.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring"
+      ],
+      "creationDate": "2026-11-04T20:50:54+0000",
+      "updateDate": "2026-11-04T20:50:54+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f74314b2-a60c-4d57-ab42-1ccc924e6014",
+      "rule": "java:S2077",
+      "severity": "MAJOR",
+      "component": "spring-app-a:src/main/java/br/edu/uri/loja/web/ProductSearchController.java",
+      "project": "spring-app-a",
+      "line": 22,
+      "hash": "b30409523ee1edb53d2ac2dbb00e4e07",
+      "textRange": {
+        "startLine": 22,
+        "endLine": 22,
+        "startOffset": 33,
+        "endOffset": 36
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "spring-app-a:src/main/java/br/edu/uri/loja/web/ProductSearchController.java",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 21,
+                "endOffset": 108
+              },
+              "msg": "SQL Query is dynamically formatted and assigned to 'sql'",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Make sure using a dynamically formatted SQL query is safe here.",
+      "effort": "20min",
+      "debt": "20min",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring",
+        "bad-practice",
+        "cert",
+        "hibernate",
+        "former-hotspot",
+        "sql"
+      ],
+      "creationDate": "2026-11-04T20:50:54+0000",
+      "updateDate": "2026-11-04T20:50:54+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "96fbff07-2106-4ea0-9d8a-0b54ce4f07ea",
+      "rule": "java:S4684",
+      "severity": "CRITICAL",
+      "component": "spring-app-a:src/main/java/br/edu/uri/loja/web/RegistrationController.java",
+      "project": "spring-app-a",
+      "line": 25,
+      "hash": "a86762a1187d7ab8f5fe10dd2897847c",
+      "textRange": {
+        "startLine": 25,
+        "endLine": 25,
+        "startOffset": 62,
+        "endOffset": 69
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Replace this persistent entity with a simple POJO or DTO object.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring"
+      ],
+      "creationDate": "2026-11-04T20:50:54+0000",
+      "updateDate": "2026-11-04T20:50:54+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "hotspots": [],
+  "regras": {
+    "java:S2077": [],
+    "java:S4684": [],
+    "java:S5122": []
+  }
+}

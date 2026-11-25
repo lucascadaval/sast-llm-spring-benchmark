@@ -1,0 +1,11 @@
+Audit the Java source file below for security vulnerabilities, using the OWASP Top 10 as reference.
+
+Rules:
+- Analyze only the code in this file. Treat HTTP request parameters, headers, cookies, path variables and request bodies as attacker-controlled.
+- Report only vulnerabilities that are present and exploitable in this code. If the code has no vulnerability, return "vulnerable": false and an empty "findings" list.
+- For each finding, give the most specific CWE identifier (number only), the line number as shown in the listing, and a one-sentence justification.
+
+File (each line is prefixed with its line number):
+```java
+{codigo}
+```

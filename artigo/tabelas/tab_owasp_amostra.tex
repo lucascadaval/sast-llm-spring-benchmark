@@ -1,0 +1,25 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Condições S, L e B na amostra de 220 casos do OWASP Benchmark}\label{tab-owasp-amostra}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|r|r|c|r|r|r|}
+\hline
+\textbf{Condição} & \textbf{TPR} & \textbf{FPR} & \textbf{J [IC 95\%]} & \textbf{Prec.} & \textbf{F1} & \textbf{Inválidas} \\ \hline
+S: CodeQL (sec.-ext.) & 1{,}000 & 0{,}409 & 0{,}591 [0{,}52; 0{,}66] & 0{,}710 & 0{,}830 & -- \\ \hline
+S: CodeQL (code-scan.) & 0{,}782 & 0{,}218 & 0{,}564 [0{,}49; 0{,}64] & 0{,}782 & 0{,}782 & -- \\ \hline
+S: SpotBugs + FindSecBugs & 0{,}964 & 0{,}554 & 0{,}409 [0{,}35; 0{,}46] & 0{,}635 & 0{,}765 & -- \\ \hline
+S: Semgrep CE & 0{,}864 & 0{,}409 & 0{,}455 [0{,}36; 0{,}55] & 0{,}679 & 0{,}760 & -- \\ \hline
+S: SonarQube Community & 0{,}273 & 0{,}064 & 0{,}209 [0{,}15; 0{,}26] & 0{,}811 & 0{,}408 & -- \\ \hline
+L: Claude Haiku 5.5 & 0{,}791 & 0{,}109 & 0{,}682 [0{,}62; 0{,}75] & 0{,}879 & 0{,}833 & 0{,}0\% \\ \hline
+L: DeepSeek V4.1 Flash & 0{,}754 & 0{,}118 & 0{,}636 [0{,}55; 0{,}71] & 0{,}865 & 0{,}806 & 14{,}1\% \\ \hline
+L: Gemini 3.5 Flash-Lite & 0{,}754 & 0{,}100 & 0{,}654 [0{,}59; 0{,}72] & 0{,}883 & 0{,}814 & 0{,}0\% \\ \hline
+L: GPT-6 Luna & 0{,}682 & 0{,}082 & 0{,}600 [0{,}53; 0{,}67] & 0{,}893 & 0{,}773 & 0{,}0\% \\ \hline
+B: tudo vulnerável & 1{,}000 & 1{,}000 & 0{,}000 & 0{,}500 & 0{,}667 & -- \\ \hline
+B: nada vulnerável & 0{,}000 & 0{,}000 & 0{,}000 & -- & 0{,}000 & -- \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize LLMs: decisão da maioria de três execuções; respostas inválidas contam como ausência de achado. B: linhas de base triviais, que marcam todos os casos ou nenhum. CodeQL (sec.-ext.) e (code-scan.): conjuntos de consultas \texttt{java-security-extended} e \texttt{java-code-scanning}.}
+\end{table}

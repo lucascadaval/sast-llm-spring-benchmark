@@ -1,0 +1,19 @@
+openai/gpt-6-luna (openai/gpt-6-luna-20260922) condição L: 780 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.0000001', 'completion': '0.0000005', 'web_search': '0.01', 'input_cache_read': '0.00000001', 'input_cache_write': '0.000000125', 'overrides': [{'min_prompt_tokens': 272000, 'prompt': '0.0000002', 'completion': '0.00000075', 'input_cache_read': '0.00000002', 'input_cache_write': '0.00000025'}]}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['OpenAI']}, 'seed': 20261103}
+  50/780 chamadas | US$ 0.0135 | tokens entrada 49571 saída 15736 (raciocínio 13224) | erros 3 inválidas 0
+  100/780 chamadas | US$ 0.0271 | tokens entrada 100498 saída 30797 (raciocínio 25864) | erros 8 inválidas 0
+  150/780 chamadas | US$ 0.0426 | tokens entrada 148477 saída 50590 (raciocínio 43327) | erros 14 inválidas 0
+  200/780 chamadas | US$ 0.0562 | tokens entrada 197013 saída 66481 (raciocínio 56999) | erros 19 inválidas 0
+  250/780 chamadas | US$ 0.0639 | tokens entrada 224653 saída 75902 (raciocínio 64443) | erros 28 inválidas 0
+  300/780 chamadas | US$ 0.0735 | tokens entrada 268081 saída 89783 (raciocínio 76128) | erros 35 inválidas 0
+  350/780 chamadas | US$ 0.0834 | tokens entrada 317634 saída 105646 (raciocínio 89620) | erros 41 inválidas 0
+  400/780 chamadas | US$ 0.0938 | tokens entrada 365396 saída 121131 (raciocínio 102806) | erros 46 inválidas 0
+  450/780 chamadas | US$ 0.1039 | tokens entrada 414957 saída 137032 (raciocínio 116642) | erros 51 inválidas 0
+  500/780 chamadas | US$ 0.1116 | tokens entrada 450355 saída 147572 (raciocínio 125167) | erros 58 inválidas 0
+  550/780 chamadas | US$ 0.1196 | tokens entrada 486168 saída 159343 (raciocínio 134915) | erros 66 inválidas 0
+  600/780 chamadas | US$ 0.1287 | tokens entrada 536392 saída 173756 (raciocínio 147174) | erros 71 inválidas 0
+  650/780 chamadas | US$ 0.1380 | tokens entrada 581551 saída 188239 (raciocínio 159268) | erros 78 inválidas 0
+  700/780 chamadas | US$ 0.1487 | tokens entrada 629443 saída 206054 (raciocínio 175019) | erros 84 inválidas 0
+  750/780 chamadas | US$ 0.1578 | tokens entrada 669891 saída 220346 (raciocínio 186886) | erros 90 inválidas 0
+  780/780 chamadas | US$ 0.1617 | tokens entrada 681049 saída 225784 (raciocínio 191195) | erros 98 inválidas 0
+fim: 780 chamadas nesta execução; custo acumulado US$ 0.1617

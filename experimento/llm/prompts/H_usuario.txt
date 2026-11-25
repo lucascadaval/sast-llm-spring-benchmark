@@ -1,0 +1,13 @@
+A static analysis tool reported the alerts below for the Java source file that follows. For each alert, decide whether it is a true positive (a vulnerability that is present and exploitable in this code) or a false positive.
+
+Rules:
+- Analyze only the code in this file. Treat HTTP request parameters, headers, cookies, path variables and request bodies as attacker-controlled.
+- Classify every alert, using its id, and give a one-sentence justification for each decision.
+
+Alerts (id | rule | CWE | line | message):
+{alertas}
+
+File (each line is prefixed with its line number):
+```java
+{codigo}
+```

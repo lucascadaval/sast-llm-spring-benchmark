@@ -1,0 +1,23 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Índice de Youden em cada uma das três execuções dos LLMs e na decisão por maioria}\label{tab-execucoes}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|r|r|r|r|r|r|r|r|r|r|r|r|}
+\hline
+& \multicolumn{6}{c|}{\textbf{OWASP Benchmark (220 casos)}} & \multicolumn{6}{c|}{\textbf{Spring Boot (40 unidades)}} \\ \hline
+\textbf{Modelo} & \textbf{Ex. 1} & \textbf{Ex. 2} & \textbf{Ex. 3} & \textbf{Maioria} & \textbf{Ampl.} & \textbf{Conc.} & \textbf{Ex. 1} & \textbf{Ex. 2} & \textbf{Ex. 3} & \textbf{Maioria} & \textbf{Ampl.} & \textbf{Conc.} \\ \hline
+Claude (L) & 0{,}673 & 0{,}709 & 0{,}682 & 0{,}682 & 0{,}036 & 93\% & 0{,}95 & 0{,}90 & 0{,}95 & 0{,}95 & 0{,}05 & 98\% \\ \hline
+Claude (H) & 0{,}882 & 0{,}909 & 0{,}909 & 0{,}909 & 0{,}027 & 95\% & 0{,}50 & 0{,}50 & 0{,}50 & 0{,}50 & 0{,}00 & 100\% \\ \hline
+DeepSeek (L) & 0{,}664 & 0{,}645 & 0{,}627 & 0{,}636 & 0{,}036 & 82\% & 1{,}00 & 0{,}95 & 0{,}90 & 1{,}00 & 0{,}10 & 92\% \\ \hline
+DeepSeek (H) & 0{,}882 & 0{,}927 & 0{,}900 & 0{,}927 & 0{,}045 & 95\% & 0{,}45 & 0{,}50 & 0{,}50 & 0{,}50 & 0{,}05 & 98\% \\ \hline
+Gemini (L) & 0{,}645 & 0{,}636 & 0{,}664 & 0{,}654 & 0{,}027 & 98\% & 1{,}00 & 1{,}00 & 1{,}00 & 1{,}00 & 0{,}00 & 100\% \\ \hline
+Gemini (H) & 0{,}754 & 0{,}754 & 0{,}754 & 0{,}754 & 0{,}000 & 100\% & 0{,}50 & 0{,}50 & 0{,}50 & 0{,}50 & 0{,}00 & 100\% \\ \hline
+GPT (L) & 0{,}554 & 0{,}527 & 0{,}627 & 0{,}600 & 0{,}100 & 84\% & 0{,}80 & 0{,}80 & 0{,}90 & 0{,}85 & 0{,}10 & 92\% \\ \hline
+GPT (H) & 0{,}764 & 0{,}791 & 0{,}836 & 0{,}809 & 0{,}073 & 91\% & 0{,}45 & 0{,}45 & 0{,}50 & 0{,}45 & 0{,}05 & 98\% \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Ampl.: diferença entre o maior e o menor J das três execuções. Conc.: casos em que as três execuções tomaram a mesma decisão. Respostas inválidas contam como ausência de achado.}
+\end{table}

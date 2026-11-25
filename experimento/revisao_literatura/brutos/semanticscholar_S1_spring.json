@@ -1,0 +1,1 @@
+{"consulta": "(\"static application security testing\" | SAST | \"static analysis\" | \"static analyzer\") + (\"large language model\" | \"large language models\" | LLM | LLMs) + (\"Spring Boot\" | Spring) + (vulnerability | vulnerabilities)", "resultados": []}

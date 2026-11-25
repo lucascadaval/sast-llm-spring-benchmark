@@ -1,0 +1,109 @@
+{
+  "versao": "26.10.0.133078",
+  "issues": [
+    {
+      "key": "9b3997d6-5209-4f08-8654-d30a241ca662",
+      "rule": "java:S4684",
+      "severity": "CRITICAL",
+      "component": "spring-app-b:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java",
+      "project": "spring-app-b",
+      "line": 26,
+      "hash": "08549fb6ebd0bc8db017afdf5505a5b4",
+      "textRange": {
+        "startLine": 26,
+        "endLine": 26,
+        "startOffset": 72,
+        "endOffset": 79
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Replace this persistent entity with a simple POJO or DTO object.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring"
+      ],
+      "creationDate": "2026-11-04T20:51:13+0000",
+      "updateDate": "2026-11-04T20:51:13+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "758046ae-28a9-4407-8513-9a7a4357d080",
+      "rule": "java:S2077",
+      "severity": "MAJOR",
+      "component": "spring-app-b:src/main/java/br/edu/uri/loja/web/ProductReportController.java",
+      "project": "spring-app-b",
+      "line": 22,
+      "hash": "95c596136ab2d71f5f523fa9d33badf7",
+      "textRange": {
+        "startLine": 22,
+        "endLine": 22,
+        "startOffset": 29,
+        "endOffset": 89
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure using a dynamically formatted SQL query is safe here.",
+      "effort": "20min",
+      "debt": "20min",
+      "author": "",
+      "tags": [
+        "cwe",
+        "spring",
+        "bad-practice",
+        "cert",
+        "hibernate",
+        "former-hotspot",
+        "sql"
+      ],
+      "creationDate": "2026-11-04T20:51:13+0000",
+      "updateDate": "2026-11-04T20:51:13+0000",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "hotspots": [],
+  "regras": {
+    "java:S2077": [],
+    "java:S4684": []
+  }
+}

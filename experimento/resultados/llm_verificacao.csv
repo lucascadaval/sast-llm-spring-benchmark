@@ -1,0 +1,5 @@
+modelo,achados_L,cwe_inexistente,cwe_nao_fraqueza,cwe_depreciada,linha_fora_do_arquivo,respostas_H,alertas_nao_classificados,ids_inexistentes,ids_repetidos
+anthropic/claude-haiku-5.5,580,0,0,0,0,669,1,0,0
+deepseek/deepseek-v4.1-flash,499,0,0,0,0,667,0,0,0
+google/gemini-3.5-flash-lite,389,0,0,0,0,669,0,0,0
+openai/gpt-6-luna,518,0,0,1,0,669,0,0,0

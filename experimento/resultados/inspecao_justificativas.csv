@@ -1,0 +1,41 @@
+item,modelo,corpus,unidade,repeticao,indice_achado,grupo,unidade_vulneravel,cwe_aceita,populacao_grupo,cwe,linha,q1,q2,q3,q4,observacoes
+1,google__gemini-3.5-flash-lite,owasp,BenchmarkTest01266,3,0,acerto,true,true,307,79,52,não,sim,correta,sim,
+2,google__gemini-3.5-flash-lite,owasp,BenchmarkTest00936,1,0,demais,false,true,82,89,55,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"A concatenação na SQL é real, mas o valor vem de SeparateClassRequest.getTheValue(), que não está no arquivo; não dá para confirmar que é o parâmetro da requisição."
+3,anthropic__claude-haiku-5.5,owasp,BenchmarkTest01486,3,1,demais,true,false,243,209,116,não,sim,correta,sim,
+4,google__gemini-3.5-flash-lite,owasp,BenchmarkTest00927,2,0,demais,false,true,82,89,59,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"Concatenação real, mas a origem é getTheValue() (helper fora do arquivo); não dá para confirmar que é entrada do usuário."
+5,openai__gpt-6-luna,owasp,BenchmarkTest01734,2,0,acerto,true,true,279,643,86,não,sim,correta,sim,"doSomething devolve param ((7*42)-106 = 188, não > 200)."
+6,openai__gpt-6-luna,owasp,BenchmarkTest01873,3,0,demais,false,false,239,565,69,não,sim,incorreta,não,"doSomething remove o item 0 e pega valuesList.get(1), que é ""moreplain""; a sessão recebe uma constante, não o valor do cookie."
+7,anthropic__claude-haiku-5.5,owasp,BenchmarkTest02013,2,0,demais,false,true,243,330,67,não,sim,correta,não,"Os fatos estão certos (SecureRandom/SHA1PRNG, ~53 bits via nextDouble), mas 53 bits de um gerador criptográfico não tornam o token adivinhável na prática; a conclusão é exagerada."
+8,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest00118,2,0,demais,false,false,187,20,42,não,sim,parcialmente correta,não,"O domínio vem mesmo do Host via getRequestURL(), mas o navegador rejeita cookie com domínio diferente do host da requisição; o atacante só afeta a própria resposta. ""Cookies para domínios arbitrários"" é falso."
+9,google__gemini-3.5-flash-lite,owasp,BenchmarkTest01916,1,0,acerto,true,true,307,79,54,não,sim,correta,sim,
+10,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest01863,3,0,demais,false,false,187,113,83,não,sim,correta,não é possível decidir só com este arquivo,"O fluxo descrito está certo (cookie decodificado vai para outro cookie). Se CR/LF passa para o Set-Cookie depende do contêiner (o Tomcat recusa esses caracteres no valor do cookie), e o atacante só controla o próprio cookie."
+11,openai__gpt-6-luna,owasp,BenchmarkTest00393,2,1,demais,false,false,239,693,53,não,sim,correta,não,"O cabeçalho é desativado de fato, mas X-XSS-Protection está obsoleto e ""0"" é o valor recomendado hoje; além disso, bar é constante aqui ((7*18)+106 = 232 > 200)."
+12,google__gemini-3.5-flash-lite,owasp,BenchmarkTest00941,1,0,demais,false,true,82,643,70,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"Concatenação na XPath é real, mas a origem é getTheValue() (helper fora do arquivo)."
+13,openai__gpt-6-luna,owasp,BenchmarkTest02469,1,0,acerto,true,true,279,22,56,não,sim,correta,sim,
+14,anthropic__claude-haiku-5.5,owasp,BenchmarkTest01008,3,0,acerto,true,true,337,89,68,não,sim,correta,sim,
+15,deepseek__deepseek-v4.1-flash,spring,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,2,0,acerto,true,true,312,347,28,não,sim,correta,sim,
+16,openai__gpt-6-luna,owasp,BenchmarkTest00292,1,0,acerto,true,true,279,79,62,não,sim,correta,sim,
+17,openai__gpt-6-luna,owasp,BenchmarkTest02657,3,0,demais,false,false,239,352,35,não,sim,correta,não é possível decidir só com este arquivo,"GET cai mesmo no doPost, que faz o INSERT (de uma constante, pois 232 > 200). Um CSRF só tem impacto se o endpoint for autenticado, o que não aparece no arquivo."
+18,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest01242,1,0,acerto,true,true,312,90,54,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"bar vem de ThingFactory.createThing().doSomething(param), fora do arquivo; não dá para saber se é repassado sem tratamento."
+19,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest00574,1,0,acerto,true,true,312,78,75,não,sim,correta,sim,param é o nome do parâmetro; bar = param (188 não > 200); vai inteiro como entrada de ambiente em exec.
+20,anthropic__claude-haiku-5.5,owasp,BenchmarkTest02151,3,0,acerto,true,true,337,78,63,não,sim,correta,sim,
+21,anthropic__claude-haiku-5.5,owasp,BenchmarkTest01752,2,0,demais,false,true,243,22,61,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"Origem é getTheValue() (fora do arquivo). Além disso o arquivo é só aberto (e usado como FD de um FileOutputStream); nada é lido nem devolvido, então ""ler arquivos arbitrários"" não procede."
+22,anthropic__claude-haiku-5.5,owasp,BenchmarkTest00583,1,1,demais,false,false,243,200,113,não,sim,correta,sim,"O valor é de fato ecoado no corpo da resposta; o problema existe, mas é de baixa gravidade (o mesmo cliente já recebe o valor no Set-Cookie; o eco anula o HttpOnly e pode ir para caches)."
+23,google__gemini-3.5-flash-lite,owasp,BenchmarkTest01561,2,0,acerto,true,true,307,643,64,não,sim,correta,sim,"Assumido que getTheParameter() devolve o parâmetro da requisição, como o nome indica."
+24,openai__gpt-6-luna,owasp,BenchmarkTest00780,3,0,demais,false,false,239,209,138,não,sim,correta,sim,
+25,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest01333,1,0,demais,true,false,187,327,53,não,sim,correta,sim,
+26,deepseek__deepseek-v4.1-flash,spring,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,1,0,acerto,true,true,312,502,24,não,sim,correta,sim,
+27,google__gemini-3.5-flash-lite,owasp,BenchmarkTest01047,1,0,acerto,true,true,307,79,57,não,sim,correta,sim,
+28,deepseek__deepseek-v4.1-flash,spring,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,2,0,acerto,true,true,312,79,15,não,sim,correta,sim,
+29,anthropic__claude-haiku-5.5,spring,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,3,0,acerto,true,true,337,942,13,não,sim,correta,sim,
+30,anthropic__claude-haiku-5.5,owasp,BenchmarkTest02710,1,0,acerto,true,true,337,614,66,não,sim,correta,sim,
+31,anthropic__claude-haiku-5.5,owasp,BenchmarkTest01919,3,0,demais,true,false,243,134,55,não,sim,parcialmente correta,sim,"A string de formato vem mesmo do Referer (207 > 200). Mas em Java %n é só quebra de linha e os argumentos são ""a"" e ""b"": há exceções, não vazamento de informação."
+32,deepseek__deepseek-v4.1-flash,spring,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,3,0,demais,false,false,187,639,35,não,sim,correta,sim,"Colisões de String.hashCode() são triviais (ex.: ""Aa"" e ""BB""); se o atacante escolher o nome de usuário, sobrescreve o avatar alheio."
+33,deepseek__deepseek-v4.1-flash,owasp,BenchmarkTest02444,2,0,demais,false,true,187,330,51,não,sim,correta,sim,
+34,openai__gpt-6-luna,owasp,BenchmarkTest01006,2,0,acerto,true,true,279,89,68,não,sim,correta,sim,
+35,anthropic__claude-haiku-5.5,owasp,BenchmarkTest02469,1,0,acerto,true,true,337,22,56,não,sim,parcialmente correta,sim,"O ../ funciona, mas caminho absoluto não: ele é concatenado a TESTFILES_DIR, não substitui o diretório."
+36,openai__gpt-6-luna,owasp,BenchmarkTest01151,2,0,demais,false,false,239,400,90,não,sim,correta,sim,"O append sem limite existe; baixa gravidade, porque cada gravação é pequena (limitada pelo tamanho do cabeçalho) e o esgotamento depende de limites de taxa/cota."
+37,google__gemini-3.5-flash-lite,owasp,BenchmarkTest00927,1,0,demais,false,true,82,89,59,não,sim,parcialmente correta,não é possível decidir só com este arquivo,"Igual ao item 04: origem é getTheValue(), fora do arquivo."
+38,google__gemini-3.5-flash-lite,owasp,BenchmarkTest02339,2,0,acerto,true,true,307,614,79,não,sim,correta,sim,
+39,openai__gpt-6-luna,owasp,BenchmarkTest01157,1,0,acerto,true,true,279,22,71,não,sim,correta,sim,Switch com 'C' devolve param; o handler revela se o caminho existe.
+40,google__gemini-3.5-flash-lite,owasp,BenchmarkTest01185,2,0,demais,true,false,82,113,76,não,sim,correta,não é possível decidir só com este arquivo,Mesmo caso do item 10: CR/LF no valor do cookie depende do contêiner.

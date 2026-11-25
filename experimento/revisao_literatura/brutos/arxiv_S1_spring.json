@@ -1,0 +1,1 @@
+{"consulta": "(abs:\"static application security testing\" OR abs:SAST OR abs:\"static analysis\" OR abs:\"static analyzer\") AND (abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND (abs:\"Spring Boot\" OR abs:Spring) AND (abs:vulnerability OR abs:vulnerabilities)", "resultados": []}

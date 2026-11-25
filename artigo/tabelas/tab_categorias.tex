@@ -1,0 +1,25 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Índice de Youden por categoria na amostra do OWASP Benchmark (condições S e L)}\label{tab-categorias}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|r|r|r|r|r|}
+\hline
+\textbf{Categoria} & \textbf{CodeQL} & \textbf{Claude} & \textbf{DeepSeek} & \textbf{Gemini} & \textbf{GPT} \\ \hline
+Injeção de comando & 0{,}40 & 0{,}80 & 0{,}90 & 0{,}90 & 0{,}50 \\ \hline
+Criptografia fraca & 0{,}90 & 0{,}90 & 0{,}40 & 0{,}90 & 1{,}00 \\ \hline
+\textit{Hash} fraco & 0{,}30 & 0{,}10 & 0{,}00 & 0{,}30 & 0{,}30 \\ \hline
+Injeção LDAP & 0{,}50 & 0{,}90 & 0{,}90 & 0{,}80 & 0{,}60 \\ \hline
+\textit{Path traversal} & 0{,}30 & 0{,}80 & 0{,}80 & 0{,}80 & 0{,}80 \\ \hline
+\textit{Cookie} sem \textit{Secure} & 1{,}00 & 0{,}80 & 0{,}50 & 0{,}10 & 0{,}90 \\ \hline
+Injeção de SQL & 0{,}20 & 0{,}80 & 0{,}80 & 0{,}60 & 0{,}80 \\ \hline
+Violação de fronteira & 0{,}40 & 0{,}00 & 0{,}50 & 0{,}10 & 0{,}00 \\ \hline
+Aleatoriedade fraca & 1{,}00 & 0{,}50 & 0{,}30 & 1{,}00 & 0{,}00 \\ \hline
+Injeção XPath & 0{,}80 & 0{,}90 & 0{,}90 & 0{,}90 & 0{,}90 \\ \hline
+XSS & 0{,}70 & 1{,}00 & 1{,}00 & 0{,}80 & 0{,}80 \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize 10 casos vulneráveis e 10 não vulneráveis por categoria. CodeQL: conjunto \texttt{security-extended}.}
+\end{table}

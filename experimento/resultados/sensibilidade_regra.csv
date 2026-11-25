@@ -1,0 +1,11 @@
+analise,modelo,condicao,J_principal,J_alternativa,casos_com_decisao_diferente
+CodeQL: regra hierárquica x scorecard oficial,CodeQL security-extended,S,0.5909,0.5909,0
+CodeQL: correspondência exata pelos marcadores do SARIF x scorecard oficial,CodeQL security-extended,S,0.5909,0.5909,0
+LLM: correspondência exata x regra hierárquica,anthropic/claude-haiku-5.5,H,0.9091,0.9091,0
+LLM: correspondência exata x regra hierárquica,anthropic/claude-haiku-5.5,L,0.6818,0.6273,12
+LLM: correspondência exata x regra hierárquica,deepseek/deepseek-v4.1-flash,H,0.9273,0.9273,0
+LLM: correspondência exata x regra hierárquica,deepseek/deepseek-v4.1-flash,L,0.6364,0.5636,8
+LLM: correspondência exata x regra hierárquica,google/gemini-3.5-flash-lite,H,0.7545,0.7545,0
+LLM: correspondência exata x regra hierárquica,google/gemini-3.5-flash-lite,L,0.6545,0.6091,5
+LLM: correspondência exata x regra hierárquica,openai/gpt-6-luna,H,0.8091,0.8091,0
+LLM: correspondência exata x regra hierárquica,openai/gpt-6-luna,L,0.6,0.5909,3

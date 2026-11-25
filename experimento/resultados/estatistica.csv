@@ -1,0 +1,17 @@
+rq,corpus,A,B,n,acertos_so_A,acertos_so_B,p,J_A,J_B,dif_J,dif_J_IC95_inf,dif_J_IC95_sup,p_holm,significativo_5pct
+RQ1,owasp,L: anthropic/claude-haiku-5.5,S: CodeQL security-extended,220,43,33,0.301872,0.681818,0.590909,0.090909,-0.018182,0.190909,1.0,False
+RQ2,owasp,H: anthropic/claude-haiku-5.5,S: CodeQL security-extended,220,39,4,0.0,0.909091,0.590909,0.318182,0.236364,0.4,0.0,True
+RQ1,owasp,L: deepseek/deepseek-v4.1-flash,S: CodeQL security-extended,220,43,38,0.656992,0.636364,0.590909,0.045455,-0.072727,0.154545,1.0,False
+RQ2,owasp,H: deepseek/deepseek-v4.1-flash,S: CodeQL security-extended,220,41,4,0.0,0.927273,0.590909,0.336364,0.254545,0.418182,0.0,True
+RQ1,owasp,L: google/gemini-3.5-flash-lite,S: CodeQL security-extended,220,41,34,0.488683,0.654545,0.590909,0.063636,-0.045455,0.172727,1.0,False
+RQ2,owasp,H: google/gemini-3.5-flash-lite,S: CodeQL security-extended,220,21,3,0.000277,0.754545,0.590909,0.163636,0.090909,0.236364,0.002772,True
+RQ1,owasp,L: openai/gpt-6-luna,S: CodeQL security-extended,220,42,41,1.0,0.6,0.590909,0.009091,-0.1,0.118182,1.0,False
+RQ2,owasp,H: openai/gpt-6-luna,S: CodeQL security-extended,220,29,5,3.9e-05,0.809091,0.590909,0.218182,0.136364,0.3,0.00054,True
+RQ1,spring,L: anthropic/claude-haiku-5.5,S: CodeQL security-extended,40,13,0,0.000244,0.95,0.3,0.65,0.55,0.75,0.002686,True
+RQ2,spring,H: anthropic/claude-haiku-5.5,S: SpotBugs+FindSecBugs,40,7,0,0.015625,0.5,0.15,0.35,0.2,0.5,0.125,False
+RQ1,spring,L: deepseek/deepseek-v4.1-flash,S: CodeQL security-extended,40,14,0,0.000122,1.0,0.3,0.7,0.55,0.85,0.001587,True
+RQ2,spring,H: deepseek/deepseek-v4.1-flash,S: SpotBugs+FindSecBugs,40,7,0,0.015625,0.5,0.15,0.35,0.2,0.5,0.125,False
+RQ1,spring,L: google/gemini-3.5-flash-lite,S: CodeQL security-extended,40,14,0,0.000122,1.0,0.3,0.7,0.55,0.85,0.001587,True
+RQ2,spring,H: google/gemini-3.5-flash-lite,S: SpotBugs+FindSecBugs,40,7,0,0.015625,0.5,0.15,0.35,0.2,0.5,0.125,False
+RQ1,spring,L: openai/gpt-6-luna,S: CodeQL security-extended,40,12,1,0.003418,0.85,0.3,0.55,0.4,0.7,0.030762,True
+RQ2,spring,H: openai/gpt-6-luna,S: SpotBugs+FindSecBugs,40,6,0,0.03125,0.45,0.15,0.3,0.15,0.45,0.15625,False

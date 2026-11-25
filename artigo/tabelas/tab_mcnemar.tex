@@ -1,0 +1,30 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Comparações pareadas: teste de McNemar exato com correção de Holm}\label{tab-mcnemar}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|c|l|l|c|c|r|}
+\hline
+\textbf{RQ} & \textbf{Conjunto} & \textbf{Comparação (A $\times$ B)} & \textbf{Dif. J (A$-$B) [IC 95\%]} & \textbf{Disc.} & \textbf{p (Holm)} \\ \hline
+RQ1 & OWASP & L Claude $\times$ S CodeQL & +0{,}091 [-0{,}02; 0{,}19] & 43/33 & 1{,}000 \\ \hline
+RQ2 & OWASP & H Claude $\times$ S CodeQL & +0{,}318 [0{,}24; 0{,}40] & 39/4 & <0{,}001* \\ \hline
+RQ1 & OWASP & L DeepSeek $\times$ S CodeQL & +0{,}045 [-0{,}07; 0{,}15] & 43/38 & 1{,}000 \\ \hline
+RQ2 & OWASP & H DeepSeek $\times$ S CodeQL & +0{,}336 [0{,}25; 0{,}42] & 41/4 & <0{,}001* \\ \hline
+RQ1 & OWASP & L Gemini $\times$ S CodeQL & +0{,}064 [-0{,}05; 0{,}17] & 41/34 & 1{,}000 \\ \hline
+RQ2 & OWASP & H Gemini $\times$ S CodeQL & +0{,}164 [0{,}09; 0{,}24] & 21/3 & 0{,}003* \\ \hline
+RQ1 & OWASP & L GPT $\times$ S CodeQL & +0{,}009 [-0{,}10; 0{,}12] & 42/41 & 1{,}000 \\ \hline
+RQ2 & OWASP & H GPT $\times$ S CodeQL & +0{,}218 [0{,}14; 0{,}30] & 29/5 & <0{,}001* \\ \hline
+RQ1 & Spring & L Claude $\times$ S CodeQL & +0{,}650 [0{,}55; 0{,}75] & 13/0 & 0{,}003* \\ \hline
+RQ2 & Spring & H Claude $\times$ S FindSecBugs & +0{,}350 [0{,}20; 0{,}50] & 7/0 & 0{,}125 \\ \hline
+RQ1 & Spring & L DeepSeek $\times$ S CodeQL & +0{,}700 [0{,}55; 0{,}85] & 14/0 & 0{,}002* \\ \hline
+RQ2 & Spring & H DeepSeek $\times$ S FindSecBugs & +0{,}350 [0{,}20; 0{,}50] & 7/0 & 0{,}125 \\ \hline
+RQ1 & Spring & L Gemini $\times$ S CodeQL & +0{,}700 [0{,}55; 0{,}85] & 14/0 & 0{,}002* \\ \hline
+RQ2 & Spring & H Gemini $\times$ S FindSecBugs & +0{,}350 [0{,}20; 0{,}50] & 7/0 & 0{,}125 \\ \hline
+RQ1 & Spring & L GPT $\times$ S CodeQL & +0{,}550 [0{,}40; 0{,}70] & 12/1 & 0{,}031* \\ \hline
+RQ2 & Spring & H GPT $\times$ S FindSecBugs & +0{,}300 [0{,}15; 0{,}45] & 6/0 & 0{,}156 \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Disc.: casos acertados só por A / só por B. * p ajustado < 0,05. Decisão dos LLMs: maioria de três execuções. FindSecBugs: SpotBugs com FindSecurityBugs.}
+\end{table}

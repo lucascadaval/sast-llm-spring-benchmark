@@ -1,0 +1,17 @@
+google/gemini-3.5-flash-lite (google/gemini-3.5-flash-lite-20260721) condição H: 669 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.0000003', 'completion': '0.0000025', 'image': '0.0000003', 'audio': '0.0000003', 'input_audio_cache': '0.00000003', 'web_search': '0.014', 'internal_reasoning': '0.0000025', 'input_cache_read': '0.00000003', 'input_cache_write': '0.0000000833333333333333'}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'medium'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['Google AI Studio']}, 'temperature': 0, 'seed': 20261103}
+  50/669 chamadas | US$ 0.1045 | tokens entrada 68223 saída 33626 (raciocínio 27482) | erros 0 inválidas 0
+  100/669 chamadas | US$ 0.2205 | tokens entrada 140977 saída 71286 (raciocínio 59008) | erros 0 inválidas 0
+  150/669 chamadas | US$ 0.3229 | tokens entrada 209042 saída 104065 (raciocínio 86659) | erros 0 inválidas 0
+  200/669 chamadas | US$ 0.4208 | tokens entrada 270156 saída 135897 (raciocínio 113395) | erros 0 inválidas 0
+  250/669 chamadas | US$ 0.5194 | tokens entrada 321203 saída 169231 (raciocínio 141187) | erros 0 inválidas 0
+  300/669 chamadas | US$ 0.6316 | tokens entrada 395966 saída 205134 (raciocínio 170694) | erros 0 inválidas 0
+  350/669 chamadas | US$ 0.7362 | tokens entrada 463536 saída 238837 (raciocínio 199174) | erros 0 inválidas 0
+  400/669 chamadas | US$ 0.8436 | tokens entrada 532650 saída 273527 (raciocínio 228299) | erros 0 inválidas 0
+  450/669 chamadas | US$ 0.9294 | tokens entrada 572220 saída 303108 (raciocínio 253631) | erros 0 inválidas 0
+  500/669 chamadas | US$ 1.0383 | tokens entrada 642837 saída 338166 (raciocínio 282250) | erros 0 inválidas 0
+  550/669 chamadas | US$ 1.1544 | tokens entrada 714689 saída 375991 (raciocínio 314081) | erros 0 inválidas 0
+  600/669 chamadas | US$ 1.2589 | tokens entrada 781463 saída 409766 (raciocínio 342893) | erros 0 inválidas 0
+  650/669 chamadas | US$ 1.3529 | tokens entrada 840333 saída 440325 (raciocínio 368411) | erros 0 inválidas 0
+  669/669 chamadas | US$ 1.3894 | tokens entrada 851547 saída 453562 (raciocínio 379969) | erros 0 inválidas 0
+fim: 669 chamadas nesta execução; custo acumulado US$ 1.3894

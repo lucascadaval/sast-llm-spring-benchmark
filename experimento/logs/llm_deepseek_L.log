@@ -1,0 +1,19 @@
+deepseek/deepseek-v4.1-flash (deepseek/deepseek-v4.1-flash-20260910) condição L: 780 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.000000045', 'completion': '0.0000005', 'input_cache_read': '0.000000018'}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['DeepInfra'], 'quantizations': ['fp8']}, 'temperature': 0, 'seed': 20261103}
+  50/780 chamadas | US$ 0.0683 | tokens entrada 50339 saída 154355 (raciocínio 152241) | erros 0 inválidas 5
+  100/780 chamadas | US$ 0.1743 | tokens entrada 106299 saída 396103 (raciocínio 391761) | erros 0 inválidas 13
+  150/780 chamadas | US$ 0.2591 | tokens entrada 158910 saída 589198 (raciocínio 582549) | erros 0 inválidas 19
+  200/780 chamadas | US$ 0.3221 | tokens entrada 211658 saída 730073 (raciocínio 720871) | erros 0 inválidas 22
+  250/780 chamadas | US$ 0.3852 | tokens entrada 248069 saída 872504 (raciocínio 860557) | erros 0 inválidas 27
+  300/780 chamadas | US$ 0.4831 | tokens entrada 292889 saída 1103257 (raciocínio 1088942) | erros 0 inválidas 36
+  350/780 chamadas | US$ 0.6053 | tokens entrada 348927 saída 1392594 (raciocínio 1376244) | erros 0 inválidas 48
+  400/780 chamadas | US$ 0.6845 | tokens entrada 401186 saída 1579679 (raciocínio 1561423) | erros 0 inválidas 55
+  450/780 chamadas | US$ 0.7589 | tokens entrada 454002 saída 1755411 (raciocínio 1734937) | erros 0 inválidas 62
+  500/780 chamadas | US$ 0.8274 | tokens entrada 496392 saída 1917167 (raciocínio 1893769) | erros 0 inválidas 66
+  550/780 chamadas | US$ 0.8995 | tokens entrada 536294 saída 2087475 (raciocínio 2062083) | erros 0 inválidas 72
+  600/780 chamadas | US$ 0.9967 | tokens entrada 588458 saída 2317407 (raciocínio 2289688) | erros 0 inválidas 81
+  650/780 chamadas | US$ 1.1000 | tokens entrada 643503 saída 2561747 (raciocínio 2532105) | erros 0 inválidas 92
+  700/780 chamadas | US$ 1.1573 | tokens entrada 696784 saída 2696871 (raciocínio 2664745) | erros 0 inválidas 95
+  750/780 chamadas | US$ 1.2175 | tokens entrada 741853 saída 2838706 (raciocínio 2804083) | erros 0 inválidas 99
+  780/780 chamadas | US$ 1.2807 | tokens entrada 759474 saída 2988530 (raciocínio 2952744) | erros 0 inválidas 106
+fim: 780 chamadas nesta execução; custo acumulado US$ 1.2807

@@ -1,0 +1,17 @@
+package br.edu.uri.loja.web;
+
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+@Controller
+public class SearchFeedbackController {
+
+    @GetMapping("/search/empty")
+    public void noResults(@RequestParam String q, HttpServletResponse response) throws IOException {
+        response.setContentType("text/html;charset=UTF-8");
+        response.getWriter().write("<p>Nenhum resultado para <b>" + q + "</b>.</p>");
+    }
+}

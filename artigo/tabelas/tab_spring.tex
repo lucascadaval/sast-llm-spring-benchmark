@@ -1,0 +1,29 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Resultados no conjunto Spring Boot (40 unidades: 20 vulneráveis e 20 corrigidas)}\label{tab-spring}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|r|r|r|r|r|r|}
+\hline
+\textbf{Condição} & \textbf{TP} & \textbf{FP} & \textbf{FN} & \textbf{TN} & \textbf{J} & \textbf{Pares} \\ \hline
+S: CodeQL (sec.-ext.) & 8 & 2 & 12 & 18 & 0{,}30 & 6 \\ \hline
+S: CodeQL (code-scan.) & 8 & 2 & 12 & 18 & 0{,}30 & 6 \\ \hline
+S: SpotBugs + FindSecBugs & 10 & 7 & 10 & 13 & 0{,}15 & 3 \\ \hline
+S: Semgrep CE & 2 & 1 & 18 & 19 & 0{,}05 & 1 \\ \hline
+S: SonarQube Community & 5 & 1 & 15 & 19 & 0{,}20 & 4 \\ \hline
+L: Claude Haiku 5.5 & 20 & 1 & 0 & 19 & 0{,}95 & 19 \\ \hline
+L: DeepSeek V4.1 Flash & 20 & 0 & 0 & 20 & 1{,}00 & 20 \\ \hline
+L: Gemini 3.5 Flash-Lite & 20 & 0 & 0 & 20 & 1{,}00 & 20 \\ \hline
+L: GPT-6 Luna & 19 & 2 & 1 & 18 & 0{,}85 & 17 \\ \hline
+H: Claude Haiku 5.5 & 10 & 0 & 10 & 20 & 0{,}50 & 10 \\ \hline
+H: DeepSeek V4.1 Flash & 10 & 0 & 10 & 20 & 0{,}50 & 10 \\ \hline
+H: Gemini 3.5 Flash-Lite & 10 & 0 & 10 & 20 & 0{,}50 & 10 \\ \hline
+H: GPT-6 Luna & 10 & 1 & 10 & 19 & 0{,}45 & 9 \\ \hline
+B: tudo vulnerável & 20 & 20 & 0 & 0 & 0{,}00 & 0 \\ \hline
+B: nada vulnerável & 0 & 0 & 20 & 20 & 0{,}00 & 0 \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Pares: pares em que só o gêmeo vulnerável foi marcado (de 20). Na condição H, a ferramenta triada é o SpotBugs + FindSecBugs. B: linhas de base triviais, que marcam todas as unidades ou nenhuma. CodeQL (sec.-ext.) e (code-scan.): conjuntos de consultas \texttt{java-security-extended} e \texttt{java-code-scanning}.}
+\end{table}

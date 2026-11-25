@@ -1,0 +1,249 @@
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Merging data extensions.
+Finished merging data extensions.
+WARNING: Not caching stages during query-loading, since max heap size is only 1800 MB.
+[1/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/InsecureBeanValidation.qlx.
+[2/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.qlx.
+[3/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/SpringBootActuators.qlx.
+[4/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/TemplateInjection.qlx.
+[5/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-807/TaintedPermissionsCheck.qlx.
+[6/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.qlx.
+[7/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-297/UnsafeHostnameVerification.qlx.
+[8/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1104/MavenPomDependsOnBintray.qlx.
+[9/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.qlx.
+[10/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/MvelInjection.qlx.
+[11/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/GroovyInjection.qlx.
+[12/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/SpelInjection.qlx.
+[13/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-209/StackTraceExposure.qlx.
+[14/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/JexlInjection.qlx.
+[15/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-113/NettyResponseSplitting.qlx.
+[16/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-732/ReadingFromWorldWritableFile.qlx.
+[17/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-780/RsaWithoutOaep.qlx.
+[18/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-601/UrlRedirect.qlx.
+[19/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-489/DebuggableAttributeEnabled.qlx.
+[20/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-326/InsufficientKeySize.qlx.
+[21/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-327/BrokenCryptoAlgorithm.qlx.
+[22/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-113/ResponseSplitting.qlx.
+[23/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-917/OgnlInjection.qlx.
+[24/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-918/RequestForgery.qlx.
+[25/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-927/ImplicitPendingIntents.qlx.
+[26/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-522/InsecureLdapAuth.qlx.
+[27/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-552/UrlForward.qlx.
+[28/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-335/PredictableSeed.qlx.
+[29/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-489/WebviewDebuggingEnabled.qlx.
+[30/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.qlx.
+[31/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-614/InsecureCookie.qlx.
+[32/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1204/StaticInitializationVector.qlx.
+[33/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-089/SqlTainted.qlx.
+[34/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-074/JndiInjection.qlx.
+[35/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-074/XsltInjection.qlx.
+[36/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-020/OverlyLargeRange.qlx.
+[37/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-352/SpringCSRFProtection.qlx.
+[38/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-338/JHipsterGeneratedPRNG.qlx.
+[39/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-295/InsecureTrustManager.qlx.
+[40/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-090/LdapInjection.qlx.
+[41/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-266/IntentUriPermissionManipulation.qlx.
+[42/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-347/MissingJWTSignatureCheck.qlx.
+[43/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.qlx.
+[44/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-940/AndroidIntentRedirection.qlx.
+[45/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-925/ImproperIntentVerification.qlx.
+[46/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-330/InsecureRandomness.qlx.
+[47/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageCookie.qlx.
+[48/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-134/ExternallyControlledFormatString.qlx.
+[49/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/ReDoS.qlx.
+[50/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/RegexInjection.qlx.
+[51/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-470/FragmentInjection.qlx.
+[52/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/PolynomialReDoS.qlx.
+[53/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-022/ZipSlip.qlx.
+[54/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.qlx.
+[55/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-829/InsecureDependencyResolution.qlx.
+[56/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.qlx.
+[57/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Likely Bugs/Arithmetic/InformationLoss.qlx.
+[58/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/ExtractionErrors.qlx.
+[59/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/SuccessfullyExtractedFiles.qlx.
+[60/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/ExtractionWarnings.qlx.
+[61/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/DatabaseQualityDiagnostics.qlx.
+[62/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-502/UnsafeDeserialization.qlx.
+[63/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCodeKotlin.qlx.
+[64/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCode.qlx.
+[65/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCodeJava.qlx.
+[66/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-022/TaintedPath.qlx.
+[67/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-441/UnsafeContentUriResolution.qlx.
+[68/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/ExternalLibraryUsage.qlx.
+[69/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-078/ExecTainted.qlx.
+[70/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/ExtractorInformation.qlx.
+[71/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-681/NumericCastTainted.qlx.
+[72/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-611/XXE.qlx.
+[73/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-023/PartialPathTraversalFromRemote.qlx.
+[74/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-643/XPathInjection.qlx.
+[75/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalTaint.qlx.
+[76/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-079/XSS.qlx.
+[77/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalSources.qlx.
+[78/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/UnsupportedExternalAPIs.qlx.
+[79/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalSinks.qlx.
+[80/80] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalApis.qlx.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/InformationLoss.ql.
+Starting evaluation of codeql/java-queries/Diagnostics/SuccessfullyExtractedFiles.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-022/TaintedPath.ql.
+Starting evaluation of codeql/java-queries/Diagnostics/ExtractionErrors.ql.
+Starting evaluation of codeql/java-queries/Diagnostics/ExtractionWarnings.ql.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCode.ql.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCodeJava.ql.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCodeKotlin.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-020/OverlyLargeRange.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-022/ZipSlip.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversalFromRemote.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-074/JndiInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-074/XsltInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecTainted.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/XSS.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-089/SqlTainted.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-090/LdapInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/GroovyInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/InsecureBeanValidation.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/MvelInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/JexlInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/SpelInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/TemplateInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1104/MavenPomDependsOnBintray.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-113/NettyResponseSplitting.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-113/ResponseSplitting.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1204/StaticInitializationVector.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-134/ExternallyControlledFormatString.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/SpringBootActuators.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-209/StackTraceExposure.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-266/IntentUriPermissionManipulation.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/InsecureTrustManager.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-297/UnsafeHostnameVerification.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageCookie.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-326/InsufficientKeySize.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-330/InsecureRandomness.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-327/BrokenCryptoAlgorithm.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-335/PredictableSeed.ql.
+[1/80 eval 279ms] Evaluation done; writing results to codeql/java-queries/Diagnostics/ExtractionWarnings.bqrs.
+[2/80 eval 313ms] Evaluation done; writing results to codeql/java-queries/Diagnostics/ExtractionErrors.bqrs.
+[3/80 eval 868ms] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCodeKotlin.bqrs.
+[4/80 eval 1s] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/InformationLoss.bqrs.
+[5/80 eval 1s] Evaluation done; writing results to codeql/java-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+[6/80 eval 1s] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCode.bqrs.
+[7/80 eval 1s] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCodeJava.bqrs.
+[8/80 eval 1.4s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1104/MavenPomDependsOnBintray.bqrs.
+[9/80 eval 1.4s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.bqrs.
+[10/80 eval 1.4s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/SpringBootActuators.bqrs.
+[11/80 eval 1.5s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.bqrs.
+[12/80 eval 1.5s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-338/JHipsterGeneratedPRNG.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-347/MissingJWTSignatureCheck.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-352/SpringCSRFProtection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-441/UnsafeContentUriResolution.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-470/FragmentInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.ql.
+[13/80 eval 28ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-489/DebuggableAttributeEnabled.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-489/WebviewDebuggingEnabled.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-502/UnsafeDeserialization.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-522/InsecureLdapAuth.ql.
+[14/80 eval 49ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-338/JHipsterGeneratedPRNG.bqrs.
+[15/80 eval 23ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-489/DebuggableAttributeEnabled.bqrs.
+[16/80 eval 91ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-352/SpringCSRFProtection.bqrs.
+[17/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversalFromRemote.bqrs.
+[18/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1204/StaticInitializationVector.bqrs.
+[19/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-022/ZipSlip.bqrs.
+[20/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/SpelInjection.bqrs.
+[21/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-074/XsltInjection.bqrs.
+[22/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.bqrs.
+[23/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/JexlInjection.bqrs.
+[24/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-074/JndiInjection.bqrs.
+[25/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/GroovyInjection.bqrs.
+[26/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-266/IntentUriPermissionManipulation.bqrs.
+[27/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-335/PredictableSeed.bqrs.
+[28/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-209/StackTraceExposure.bqrs.
+[29/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.bqrs.
+[30/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageCookie.bqrs.
+[31/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-326/InsufficientKeySize.bqrs.
+[32/80 eval 472ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-441/UnsafeContentUriResolution.bqrs.
+[33/80 eval 442ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-489/WebviewDebuggingEnabled.bqrs.
+[34/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-020/OverlyLargeRange.bqrs.
+[35/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-090/LdapInjection.bqrs.
+[36/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/MvelInjection.bqrs.
+[37/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/TemplateInjection.bqrs.
+[38/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-113/NettyResponseSplitting.bqrs.
+[39/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-113/ResponseSplitting.bqrs.
+[40/80 eval 2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-134/ExternallyControlledFormatString.bqrs.
+[41/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-297/UnsafeHostnameVerification.bqrs.
+[42/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/InsecureTrustManager.bqrs.
+[43/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-327/BrokenCryptoAlgorithm.bqrs.
+[44/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/InsecureBeanValidation.bqrs.
+[45/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-330/InsecureRandomness.bqrs.
+[46/80 eval 589ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-470/FragmentInjection.bqrs.
+[47/80 eval 2.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecTainted.bqrs.
+[48/80 eval 616ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-347/MissingJWTSignatureCheck.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-552/UrlForward.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-601/UrlRedirect.ql.
+[49/80 eval 594ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-522/InsecureLdapAuth.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-611/XXE.ql.
+[50/80 eval 29ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-611/XXE.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-614/InsecureCookie.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-643/XPathInjection.ql.
+[51/80 eval 97ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-552/UrlForward.bqrs.
+[52/80 eval 25ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-614/InsecureCookie.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-681/NumericCastTainted.ql.
+[53/80 eval 149ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-601/UrlRedirect.bqrs.
+[54/80 eval 24ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-681/NumericCastTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/PolynomialReDoS.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/RegexInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/ReDoS.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-732/ReadingFromWorldWritableFile.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-780/RsaWithoutOaep.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-807/TaintedPermissionsCheck.ql.
+[55/80 eval 106ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-643/XPathInjection.bqrs.
+[56/80 eval 79ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/ReDoS.bqrs.
+[57/80 eval 91ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/PolynomialReDoS.bqrs.
+[58/80 eval 90ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-780/RsaWithoutOaep.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-829/InsecureDependencyResolution.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-917/OgnlInjection.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-918/RequestForgery.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-925/ImproperIntentVerification.ql.
+[59/80 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-829/InsecureDependencyResolution.bqrs.
+[60/80 eval 7ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-925/ImproperIntentVerification.bqrs.
+[61/80 eval 132ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-732/ReadingFromWorldWritableFile.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/ImplicitPendingIntents.ql.
+[62/80 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.bqrs.
+[63/80 eval 182ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-807/TaintedPermissionsCheck.bqrs.
+[64/80 eval 91ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-917/OgnlInjection.bqrs.
+[65/80 eval 209ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/RegexInjection.bqrs.
+[66/80 eval 2.5s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-089/SqlTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-940/AndroidIntentRedirection.ql.
+Starting evaluation of codeql/java-queries/Telemetry/DatabaseQualityDiagnostics.ql.
+Starting evaluation of codeql/java-queries/Telemetry/ExternalLibraryUsage.ql.
+Starting evaluation of codeql/java-queries/Telemetry/ExtractorInformation.ql.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalApis.ql.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalSinks.ql.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalSources.ql.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalTaint.ql.
+[67/80 eval 9ms] Evaluation done; writing results to codeql/java-queries/Telemetry/DatabaseQualityDiagnostics.bqrs.
+[68/80 eval 112ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/ImplicitPendingIntents.bqrs.
+[69/80 eval 60ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-940/AndroidIntentRedirection.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/UnsupportedExternalAPIs.ql.
+[70/80 eval 48ms] Evaluation done; writing results to codeql/java-queries/Telemetry/ExtractorInformation.bqrs.
+[71/80 eval 61ms] Evaluation done; writing results to codeql/java-queries/Telemetry/ExternalLibraryUsage.bqrs.
+[72/80 eval 2.6s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-022/TaintedPath.bqrs.
+[73/80 eval 2.6s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/XSS.bqrs.
+[74/80 eval 116ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalSources.bqrs.
+[75/80 eval 1.1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-502/UnsafeDeserialization.bqrs.
+[76/80 eval 171ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalTaint.bqrs.
+[77/80 eval 228ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalApis.bqrs.
+[78/80 eval 198ms] Evaluation done; writing results to codeql/java-queries/Telemetry/UnsupportedExternalAPIs.bqrs.
+[79/80 eval 247ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalSinks.bqrs.
+[80/80 eval 707ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-918/RequestForgery.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+CodeQL scanned 34 out of 34 Java/Kotlin files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.

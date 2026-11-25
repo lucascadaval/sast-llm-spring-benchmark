@@ -1,0 +1,19 @@
+cwe,nome,conjunto,categoria_owasp_benchmark,owasp_top10_2025,cwe_top25_2025_posicao
+22,Improper Limitation of a Pathname to a Restricted Directory,OWASP+Spring,pathtraver,A01:2025 Broken Access Control,6
+78,Improper Neutralization of Special Elements used in an OS Command,OWASP,cmdi,A05:2025 Injection,9
+79,Improper Neutralization of Input During Web Page Generation,OWASP+Spring,xss,A05:2025 Injection,1
+89,Improper Neutralization of Special Elements used in an SQL Command,OWASP+Spring,sqli,A05:2025 Injection,2
+90,Improper Neutralization of Special Elements used in an LDAP Query,OWASP,ldapi,A05:2025 Injection,
+327,Use of a Broken or Risky Cryptographic Algorithm,OWASP,crypto,A04:2025 Cryptographic Failures,
+328,Use of Weak Hash,OWASP,hash,A04:2025 Cryptographic Failures,
+330,Use of Insufficiently Random Values,OWASP,weakrand,A04:2025 Cryptographic Failures,
+347,Improper Verification of Cryptographic Signature,Spring,,A04:2025 Cryptographic Failures,
+501,Trust Boundary Violation,OWASP,trustbound,A06:2025 Insecure Design,
+502,Deserialization of Untrusted Data,Spring,,A08:2025 Software or Data Integrity Failures,15
+614,Sensitive Cookie in HTTPS Session Without 'Secure' Attribute,OWASP,securecookie,A02:2025 Security Misconfiguration,
+639,Authorization Bypass Through User-Controlled Key,Spring,,A01:2025 Broken Access Control,24
+643,Improper Neutralization of Data within XPath Expressions,OWASP,xpathi,A05:2025 Injection,
+862,Missing Authorization,Spring,,A01:2025 Broken Access Control,4
+915,Improperly Controlled Modification of Dynamically-Determined Object Attributes,Spring,,A08:2025 Software or Data Integrity Failures,
+918,Server-Side Request Forgery,Spring,,A01:2025 Broken Access Control,22
+942,Permissive Cross-domain Security Policy with Untrusted Domains,Spring,,A02:2025 Security Misconfiguration,

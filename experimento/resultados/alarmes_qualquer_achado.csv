@@ -1,0 +1,31 @@
+abordagem,condicao,corpus,classe,n,com_achado_da_categoria,com_qualquer_achado,com_qualquer_achado_em_alguma_repeticao
+anthropic/claude-haiku-5.5,L,owasp,vulneravel,110,87,97,103
+anthropic/claude-haiku-5.5,L,owasp,nao_vulneravel,110,12,26,40
+anthropic/claude-haiku-5.5,L,spring,vulneravel,20,20,20,20
+anthropic/claude-haiku-5.5,L,spring,nao_vulneravel,20,1,2,3
+deepseek/deepseek-v4.1-flash,L,owasp,vulneravel,110,83,90,105
+deepseek/deepseek-v4.1-flash,L,owasp,nao_vulneravel,110,13,34,49
+deepseek/deepseek-v4.1-flash,L,spring,vulneravel,20,20,20,20
+deepseek/deepseek-v4.1-flash,L,spring,nao_vulneravel,20,0,3,7
+google/gemini-3.5-flash-lite,L,owasp,vulneravel,110,83,88,88
+google/gemini-3.5-flash-lite,L,owasp,nao_vulneravel,110,11,18,20
+google/gemini-3.5-flash-lite,L,spring,vulneravel,20,20,20,20
+google/gemini-3.5-flash-lite,L,spring,nao_vulneravel,20,0,1,1
+openai/gpt-6-luna,L,owasp,vulneravel,110,75,89,99
+openai/gpt-6-luna,L,owasp,nao_vulneravel,110,9,34,55
+openai/gpt-6-luna,L,spring,vulneravel,20,19,20,20
+openai/gpt-6-luna,L,spring,nao_vulneravel,20,2,5,8
+CodeQL security-extended,S,owasp,vulneravel,110,110,110,
+CodeQL security-extended,S,owasp,nao_vulneravel,110,45,77,
+CodeQL code-scanning,S,spring,vulneravel,20,8,8,
+CodeQL code-scanning,S,spring,nao_vulneravel,20,2,2,
+CodeQL security-extended,S,spring,vulneravel,20,8,8,
+CodeQL security-extended,S,spring,nao_vulneravel,20,2,2,
+Semgrep,S,spring,vulneravel,20,2,3,
+Semgrep,S,spring,nao_vulneravel,20,1,1,
+SonarQube,S,spring,vulneravel,20,5,5,
+SonarQube,S,spring,nao_vulneravel,20,1,1,
+SpotBugs+FindSecBugs,S,spring,vulneravel,20,10,18,
+SpotBugs+FindSecBugs,S,spring,nao_vulneravel,20,7,18,
+SpotBugs+FindSecBugs (sem SPRING_ENDPOINT),S,spring,vulneravel,20,10,13,
+SpotBugs+FindSecBugs (sem SPRING_ENDPOINT),S,spring,nao_vulneravel,20,7,11,

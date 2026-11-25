@@ -1,0 +1,18 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{Uso de \textit{tokens}, custo e tempo dos LLMs (condições L e H, três execuções)}\label{tab-custo}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|r|r|r|r|r|r|r|r|}
+\hline
+\textbf{Modelo} & \textbf{Chamadas} & \textbf{Entrada} & \textbf{Saída} & \textbf{Raciocínio} & \textbf{US\$ L} & \textbf{US\$ H} & \textbf{US\$ total} & \textbf{s/cham.} \\ \hline
+Claude Haiku 5.5 & 1.449 & 2.719.608 & 689.765 & 491.909 & 0{,}32 & 0{,}30 & 0{,}62 & 4{,}1 \\ \hline
+DeepSeek V4.1 Flash & 1.449 & 1.458.516 & 3.675.579 & 3.553.838 & 1{,}28 & 0{,}33 & 1{,}61 & 16{,}5 \\ \hline
+Gemini 3.5 Flash-Lite & 1.449 & 1.777.842 & 990.390 & 885.674 & 1{,}62 & 1{,}39 & 3{,}01 & 2{,}9 \\ \hline
+GPT-6 Luna & 1.449 & 1.487.565 & 387.567 & 279.084 & 0{,}19 & 0{,}11 & 0{,}30 & 4{,}8 \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize \textit{Tokens} e custo informados pela API do OpenRouter em cada chamada; os \textit{tokens} de raciocínio estão incluídos na saída.}
+\end{table}

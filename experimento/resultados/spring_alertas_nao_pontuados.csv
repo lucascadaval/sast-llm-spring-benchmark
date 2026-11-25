@@ -1,0 +1,6 @@
+ferramenta,alertas_total,alertas_fora_das_unidades,alertas_em_unidade_com_outra_cwe
+SpotBugs+FindSecBugs,67,2,48
+Semgrep,4,0,1
+CodeQL code-scanning,11,0,1
+CodeQL security-extended,11,0,1
+SonarQube,6,0,0

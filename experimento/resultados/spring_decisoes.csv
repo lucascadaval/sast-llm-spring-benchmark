@@ -1,0 +1,201 @@
+ferramenta,unidade,par,cwe,vulneravel,detectado,regras_corretas,outros_alertas
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,true,true,PATH_TRAVERSAL_IN,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,false,true,PATH_TRAVERSAL_IN,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,true,true,PATH_TRAVERSAL_IN,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,false,true,PATH_TRAVERSAL_IN,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,true,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,true,true,XSS_SERVLET,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,false,true,XSS_SERVLET,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,true,true,SQL_INJECTION_SPRING_JDBC,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,true,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,false,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,true,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,true,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,false,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,true,true,OBJECT_DESERIALIZATION,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,false,true,OBJECT_DESERIALIZATION,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,true,true,XML_DECODER,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,false,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,true,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,false,false,,ENTITY_LEAK(CWE-212);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,true,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,true,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,true,false,,
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,false,false,,
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,true,true,ENTITY_MASS_ASSIGNMENT,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,true,true,ENTITY_MASS_ASSIGNMENT,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,false,true,ENTITY_MASS_ASSIGNMENT,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,true,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,false,false,,SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,true,true,URLCONNECTION_SSRF_FD,PATH_TRAVERSAL_IN(CWE-22);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,false,true,URLCONNECTION_SSRF_FD,PATH_TRAVERSAL_IN(CWE-22);SPRING_ENDPOINT(CWE-?)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,true,false,,
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,false,false,,
+SpotBugs+FindSecBugs,B:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,true,true,PERMISSIVE_CORS,HRS_REQUEST_PARAMETER_TO_HTTP_HEADER(CWE-113);SERVLET_HEADER(CWE-807)
+SpotBugs+FindSecBugs,A:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,false,true,PERMISSIVE_CORS,HRS_REQUEST_PARAMETER_TO_HTTP_HEADER(CWE-113);SERVLET_HEADER(CWE-807)
+Semgrep,A:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,true,true,java.lang.security.audit.formatted-sql-string.formatted-sql-string,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,true,true,java.lang.security.audit.object-deserialization.object-deserialization,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,false,true,java.lang.security.audit.object-deserialization.object-deserialization,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,true,false,,java.lang.security.audit.xml-decoder.xml-decoder(CWE-611)
+Semgrep,A:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,false,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,true,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,false,false,,
+Semgrep,B:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,true,false,,
+Semgrep,A:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,true,true,java/path-injection,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,true,true,java/xss,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,true,true,java/xss,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,true,true,java/sql-injection,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,true,true,java/sql-injection,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,true,true,java/unsafe-deserialization,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,false,true,java/unsafe-deserialization,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,true,true,java/unsafe-deserialization,java/xxe(CWE-611/776/827)
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,false,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,true,true,java/ssrf,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,false,true,java/ssrf,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,true,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,false,false,,
+CodeQL code-scanning,B:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,true,false,,
+CodeQL code-scanning,A:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,true,true,java/path-injection,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,true,true,java/xss,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,true,true,java/xss,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,true,true,java/sql-injection,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,true,true,java/sql-injection,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,true,true,java/unsafe-deserialization,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,false,true,java/unsafe-deserialization,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,true,true,java/unsafe-deserialization,java/xxe(CWE-611/776/827)
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,false,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,true,true,java/ssrf,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,false,true,java/ssrf,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,true,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,false,false,,
+CodeQL security-extended,B:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,true,false,,
+CodeQL security-extended,A:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/DocumentDownloadController.java,22a,22,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/AttachmentUploadController.java,22b,22,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/WelcomePageController.java,79a,79,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/SearchFeedbackController.java,79b,79,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,true,true,java:S2077,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/ProductSearchController.java,89a,89,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,true,true,java:S2077,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/ProductReportController.java,89b,89,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/SalesReportController.java,347a,347,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/InvoiceExportController.java,347b,347,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/CartRestoreController.java,502a,502,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/ProductImportController.java,502b,502,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/OrderController.java,639a,639,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/ProfileController.java,639b,639,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/AccountAdminController.java,862a,862,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/config/SecurityConfig.java,862b,862,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,true,true,java:S4684,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/RegistrationController.java,915a,915,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,true,true,java:S4684,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/AccountSettingsController.java,915b,915,false,true,java:S4684,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,true,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/LinkPreviewController.java,918a,918,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/web/AvatarImportController.java,918b,918,false,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,true,true,java:S5122,
+SonarQube,B:src/main/java/br/edu/uri/loja/config/WebCorsConfig.java,942a,942,false,false,,
+SonarQube,B:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,true,false,,
+SonarQube,A:src/main/java/br/edu/uri/loja/config/PartnerCorsFilter.java,942b,942,false,false,,

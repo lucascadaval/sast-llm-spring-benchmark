@@ -1,0 +1,221 @@
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Merging data extensions.
+Finished merging data extensions.
+WARNING: Not caching stages during query-loading, since max heap size is only 1800 MB.
+[1/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/MvelInjection.ql.
+[2/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/GroovyInjection.ql.
+[3/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-807/TaintedPermissionsCheck.ql.
+[4/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/InsecureBeanValidation.ql.
+[5/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/JexlInjection.ql.
+[6/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/TemplateInjection.ql.
+[7/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.ql.
+[8/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-780/RsaWithoutOaep.ql.
+[9/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-209/StackTraceExposure.ql.
+[10/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-297/UnsafeHostnameVerification.ql.
+[11/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/SpelInjection.ql.
+[12/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-326/InsufficientKeySize.ql.
+[13/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/SpringBootActuators.ql.
+[14/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-601/UrlRedirect.ql.
+[15/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.ql.
+[16/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.ql.
+[17/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1104/MavenPomDependsOnBintray.ql.
+[18/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-917/OgnlInjection.ql.
+[19/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-113/NettyResponseSplitting.ql.
+[20/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-113/ResponseSplitting.ql.
+[21/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-327/BrokenCryptoAlgorithm.ql.
+[22/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-918/RequestForgery.ql.
+[23/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-927/ImplicitPendingIntents.ql.
+[24/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-522/InsecureLdapAuth.ql.
+[25/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-732/ReadingFromWorldWritableFile.ql.
+[26/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-074/XsltInjection.ql.
+[27/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-552/UrlForward.ql.
+[28/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-335/PredictableSeed.ql.
+[29/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-266/IntentUriPermissionManipulation.ql.
+[30/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.ql.
+[31/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-295/InsecureTrustManager.ql.
+[32/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-940/AndroidIntentRedirection.ql.
+[33/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-347/MissingJWTSignatureCheck.ql.
+[34/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-489/DebuggableAttributeEnabled.ql.
+[35/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-489/WebviewDebuggingEnabled.ql.
+[36/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1204/StaticInitializationVector.ql.
+[37/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-614/InsecureCookie.ql.
+[38/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-089/SqlTainted.ql.
+[39/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-074/JndiInjection.ql.
+[40/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-020/OverlyLargeRange.ql.
+[41/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-090/LdapInjection.ql.
+[42/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-925/ImproperIntentVerification.ql.
+[43/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageCookie.ql.
+[44/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-330/InsecureRandomness.ql.
+[45/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-134/ExternallyControlledFormatString.ql.
+[46/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-352/SpringCSRFProtection.ql.
+[47/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-338/JHipsterGeneratedPRNG.ql.
+[48/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-502/UnsafeDeserialization.ql.
+[49/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-022/TaintedPath.ql.
+[50/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/RegexInjection.ql.
+[51/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/ReDoS.ql.
+[52/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-730/PolynomialReDoS.ql.
+[53/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.ql.
+[54/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-470/FragmentInjection.ql.
+[55/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.ql.
+[56/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-022/ZipSlip.ql.
+[57/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-441/UnsafeContentUriResolution.ql.
+[58/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-611/XXE.ql.
+[59/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-078/ExecTainted.ql.
+[60/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-681/NumericCastTainted.ql.
+[61/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-023/PartialPathTraversalFromRemote.ql.
+[62/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-643/XPathInjection.ql.
+[63/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-829/InsecureDependencyResolution.ql.
+[64/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-079/XSS.ql.
+[65/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.ql.
+[66/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Likely Bugs/Arithmetic/InformationLoss.ql.
+[67/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/AllowBackupAttributeEnabled.qlx.
+[68/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-926/ContentProviderIncompletePermissions.qlx.
+[69/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.qlx.
+[70/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-297/InsecureJavaMail.qlx.
+[71/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-524/SensitiveKeyboardCache.qlx.
+[72/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/AndroidSensitiveTextField.qlx.
+[73/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-927/SensitiveCommunication.qlx.
+[74/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/AndroidSensitiveNotifications.qlx.
+[75/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-190/ComparisonWithWiderType.qlx.
+[76/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.qlx.
+[77/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.qlx.
+[78/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-807/ConditionalBypass.qlx.
+[79/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-927/SensitiveResultReceiver.qlx.
+[80/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-676/PotentiallyDangerousFunction.qlx.
+[81/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.qlx.
+[82/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-367/TOCTOURace.qlx.
+[83/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-421/SocketAuthRace.qlx.
+[84/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-094/ArbitraryApkInstallation.qlx.
+[85/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-835/InfiniteLoop.qlx.
+[86/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-190/ArithmeticUncontrolled.qlx.
+[87/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-190/ArithmeticTainted.qlx.
+[88/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-522/InsecureBasicAuth.qlx.
+[89/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-295/AndroidMissingCertificatePinning.qlx.
+[90/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-501/TrustBoundaryViolation.qlx.
+[91/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.qlx.
+[92/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-117/LogInjection.qlx.
+[93/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.qlx.
+[94/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageProperties.qlx.
+[95/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-089/SqlConcatenated.qlx.
+[96/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-749/UnsafeAndroidAccess.qlx.
+[97/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.qlx.
+[98/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.qlx.
+[99/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-352/CsrfUnprotectedRequestType.qlx.
+[100/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.qlx.
+[101/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-078/ExecRelative.qlx.
+[102/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/ExtractionErrors.ql.
+[103/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/SuccessfullyExtractedFiles.ql.
+[104/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Diagnostics/ExtractionWarnings.ql.
+[105/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/DatabaseQualityDiagnostics.ql.
+[106/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCodeKotlin.ql.
+[107/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCode.ql.
+[108/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Metrics/Summaries/LinesOfCodeJava.ql.
+[109/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalTaint.ql.
+[110/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/UnsupportedExternalAPIs.ql.
+[111/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalSources.ql.
+[112/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/ExternalLibraryUsage.ql.
+[113/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalSinks.ql.
+[114/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/ExtractorInformation.ql.
+[115/124] No need to rerun /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Telemetry/SupportedExternalApis.ql.
+[116/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.qlx.
+[117/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-312/CleartextStorageSharedPrefs.qlx.
+[118/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-078/ExecUnescaped.qlx.
+[119/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-532/SensitiveInfoLog.qlx.
+[120/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-023/PartialPathTraversal.qlx.
+[121/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Likely Bugs/Concurrency/UnreleasedLock.qlx.
+[122/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-078/ExecTaintedEnvironment.qlx.
+[123/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-287/AndroidInsecureKeys.qlx.
+[124/124] Loaded /Users/lucascadaval/tcc-ferramentas/codeql/qlpacks/codeql/java-queries/1.12.0/Security/CWE/CWE-273/UnsafeCertTrust.qlx.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecRelative.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-117/LogInjection.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/UnreleasedLock.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecTaintedEnvironment.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecUnescaped.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversal.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-089/SqlConcatenated.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/ArbitraryApkInstallation.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ArithmeticTainted.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveTextField.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ArithmeticUncontrolled.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ComparisonWithWiderType.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveNotifications.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-273/UnsafeCertTrust.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureKeys.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/AndroidMissingCertificatePinning.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-297/InsecureJavaMail.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/AllowBackupAttributeEnabled.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageProperties.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageSharedPrefs.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-367/TOCTOURace.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-352/CsrfUnprotectedRequestType.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-501/TrustBoundaryViolation.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-421/SocketAuthRace.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-522/InsecureBasicAuth.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-532/SensitiveInfoLog.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-524/SensitiveKeyboardCache.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-676/PotentiallyDangerousFunction.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-749/UnsafeAndroidAccess.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-807/ConditionalBypass.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-835/InfiniteLoop.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-926/ContentProviderIncompletePermissions.ql.
+[1/44 eval 379ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.bqrs.
+[2/44 eval 390ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.bqrs.
+[3/44 eval 393ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.bqrs.
+[4/44 eval 402ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ComparisonWithWiderType.bqrs.
+[5/44 eval 426ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecRelative.bqrs.
+[6/44 eval 430ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecUnescaped.bqrs.
+[7/44 eval 433ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversal.bqrs.
+[8/44 eval 471ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/ArbitraryApkInstallation.bqrs.
+[9/44 eval 484ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/UnreleasedLock.bqrs.
+[10/44 eval 499ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.bqrs.
+[11/44 eval 541ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-117/LogInjection.bqrs.
+[12/44 eval 578ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecTaintedEnvironment.bqrs.
+[13/44 eval 609ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ArithmeticUncontrolled.bqrs.
+[14/44 eval 688ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.bqrs.
+[15/44 eval 703ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-273/UnsafeCertTrust.bqrs.
+[16/44 eval 707ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.bqrs.
+[17/44 eval 713ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureKeys.bqrs.
+[18/44 eval 717ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveTextField.bqrs.
+[19/44 eval 739ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/AllowBackupAttributeEnabled.bqrs.
+[20/44 eval 745ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.bqrs.
+[21/44 eval 749ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/AndroidMissingCertificatePinning.bqrs.
+[22/44 eval 753ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.bqrs.
+[23/44 eval 761ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageProperties.bqrs.
+[24/44 eval 769ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-297/InsecureJavaMail.bqrs.
+[25/44 eval 781ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageSharedPrefs.bqrs.
+[26/44 eval 783ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.bqrs.
+[27/44 eval 811ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.bqrs.
+[28/44 eval 822ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-367/TOCTOURace.bqrs.
+[29/44 eval 831ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-522/InsecureBasicAuth.bqrs.
+[30/44 eval 847ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-749/UnsafeAndroidAccess.bqrs.
+[31/44 eval 861ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-524/SensitiveKeyboardCache.bqrs.
+[32/44 eval 867ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-676/PotentiallyDangerousFunction.bqrs.
+[33/44 eval 869ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-835/InfiniteLoop.bqrs.
+[34/44 eval 869ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-926/ContentProviderIncompletePermissions.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/SensitiveCommunication.ql.
+[35/44 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/SensitiveCommunication.bqrs.
+[36/44 eval 1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-421/SocketAuthRace.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/SensitiveResultReceiver.ql.
+[37/44 eval 1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-807/ConditionalBypass.bqrs.
+[38/44 eval 1s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-352/CsrfUnprotectedRequestType.bqrs.
+[39/44 eval 26ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/SensitiveResultReceiver.bqrs.
+[40/44 eval 1.2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveNotifications.bqrs.
+[41/44 eval 1.2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-532/SensitiveInfoLog.bqrs.
+[42/44 eval 1.2s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-501/TrustBoundaryViolation.bqrs.
+[43/44 eval 1.3s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ArithmeticTainted.bqrs.
+[44/44 eval 1.4s] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-089/SqlConcatenated.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+CodeQL scanned 34 out of 34 Java/Kotlin files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.

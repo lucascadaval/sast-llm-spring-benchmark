@@ -1,0 +1,5 @@
+openai/gpt-6-luna (openai/gpt-6-luna-20260922) condição L: 98 chamadas pendentes, 682 já feitas, custo anterior US$ 0.1617; preço {'prompt': '0.0000001', 'completion': '0.0000005', 'web_search': '0.01', 'input_cache_read': '0.00000001', 'input_cache_write': '0.000000125', 'overrides': [{'min_prompt_tokens': 272000, 'prompt': '0.0000002', 'completion': '0.00000075', 'input_cache_read': '0.00000002', 'input_cache_write': '0.00000025'}]}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['OpenAI']}, 'seed': 20261103}
+  50/98 chamadas | US$ 0.1754 | tokens entrada 49853 saída 16463 (raciocínio 13881) | erros 0 inválidas 0
+  98/98 chamadas | US$ 0.1893 | tokens entrada 98117 saída 34271 (raciocínio 29359) | erros 0 inválidas 0
+fim: 98 chamadas nesta execução; custo acumulado US$ 0.1893

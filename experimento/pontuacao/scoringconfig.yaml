@@ -1,0 +1,8 @@
+# Configuração do gerador oficial de scorecards (BenchmarkUtils) para os resultados novos do TCC.
+expectedresults: expectedresults-1.2.csv
+resultsfileordir: results_novos
+focustool: none
+anonymousmode: false
+averageonlymode: false
+mixedmode: false
+includeprecision: true

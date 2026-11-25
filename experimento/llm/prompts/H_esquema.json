@@ -1,0 +1,24 @@
+{
+  "name": "alert_triage",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "alerts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {"type": "integer"},
+            "true_positive": {"type": "boolean"},
+            "justification": {"type": "string"}
+          },
+          "required": ["id", "true_positive", "justification"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["alerts"],
+    "additionalProperties": false
+  }
+}

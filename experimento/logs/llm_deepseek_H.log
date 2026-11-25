@@ -1,0 +1,17 @@
+deepseek/deepseek-v4.1-flash (deepseek/deepseek-v4.1-flash-20260910) condição H: 669 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.000000045', 'completion': '0.0000005', 'input_cache_read': '0.000000018'}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['DeepInfra'], 'quantizations': ['fp8']}, 'temperature': 0, 'seed': 20261103}
+  50/669 chamadas | US$ 0.0302 | tokens entrada 57182 saída 53113 (raciocínio 45824) | erros 0 inválidas 0
+  100/669 chamadas | US$ 0.0617 | tokens entrada 115484 saída 108975 (raciocínio 94552) | erros 0 inválidas 0
+  150/669 chamadas | US$ 0.0920 | tokens entrada 170342 saída 165158 (raciocínio 145052) | erros 0 inválidas 1
+  200/669 chamadas | US$ 0.1173 | tokens entrada 220586 saída 210548 (raciocínio 184416) | erros 0 inválidas 1
+  250/669 chamadas | US$ 0.1390 | tokens entrada 263903 saída 256429 (raciocínio 223773) | erros 0 inválidas 1
+  300/669 chamadas | US$ 0.1698 | tokens entrada 322979 saída 327916 (raciocínio 287984) | erros 0 inválidas 2
+  350/669 chamadas | US$ 0.1934 | tokens entrada 378711 saída 382375 (raciocínio 336448) | erros 0 inválidas 2
+  400/669 chamadas | US$ 0.2134 | tokens entrada 434486 saída 428376 (raciocínio 376336) | erros 0 inválidas 2
+  450/669 chamadas | US$ 0.2319 | tokens entrada 472110 saída 471053 (raciocínio 413123) | erros 0 inválidas 2
+  500/669 chamadas | US$ 0.2537 | tokens entrada 528577 saída 521399 (raciocínio 456198) | erros 0 inválidas 2
+  550/669 chamadas | US$ 0.2790 | tokens entrada 586010 saída 579900 (raciocínio 507949) | erros 0 inválidas 2
+  600/669 chamadas | US$ 0.2982 | tokens entrada 640355 saída 623905 (raciocínio 546010) | erros 0 inválidas 2
+  650/669 chamadas | US$ 0.3155 | tokens entrada 688565 saída 663434 (raciocínio 579573) | erros 0 inválidas 2
+  669/669 chamadas | US$ 0.3256 | tokens entrada 699042 saída 687049 (raciocínio 601094) | erros 0 inválidas 2
+fim: 669 chamadas nesta execução; custo acumulado US$ 0.3256

@@ -1,0 +1,19 @@
+google/gemini-3.5-flash-lite (google/gemini-3.5-flash-lite-20260721) condição L: 780 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.0000003', 'completion': '0.0000025', 'image': '0.0000003', 'audio': '0.0000003', 'input_audio_cache': '0.00000003', 'web_search': '0.014', 'internal_reasoning': '0.0000025', 'input_cache_read': '0.00000003', 'input_cache_write': '0.0000000833333333333333'}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'medium'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['Google AI Studio']}, 'temperature': 0, 'seed': 20261103}
+  50/780 chamadas | US$ 0.1130 | tokens entrada 63792 saída 37535 (raciocínio 35678) | erros 0 inválidas 0
+  100/780 chamadas | US$ 0.2226 | tokens entrada 132341 saída 73163 (raciocínio 69340) | erros 0 inválidas 0
+  150/780 chamadas | US$ 0.3309 | tokens entrada 197019 saída 108728 (raciocínio 102654) | erros 0 inválidas 0
+  200/780 chamadas | US$ 0.4424 | tokens entrada 260332 saída 145726 (raciocínio 137689) | erros 0 inválidas 0
+  250/780 chamadas | US$ 0.5218 | tokens entrada 303757 saída 172254 (raciocínio 162389) | erros 0 inválidas 0
+  300/780 chamadas | US$ 0.6255 | tokens entrada 359291 saída 207090 (raciocínio 195303) | erros 0 inválidas 0
+  350/780 chamadas | US$ 0.7379 | tokens entrada 427515 saída 243852 (raciocínio 230046) | erros 0 inválidas 0
+  400/780 chamadas | US$ 0.8458 | tokens entrada 490731 saída 279448 (raciocínio 263599) | erros 0 inválidas 0
+  450/780 chamadas | US$ 0.9583 | tokens entrada 555939 saída 316606 (raciocínio 298572) | erros 0 inválidas 0
+  500/780 chamadas | US$ 1.0467 | tokens entrada 607352 saída 345784 (raciocínio 325865) | erros 0 inválidas 0
+  550/780 chamadas | US$ 1.1462 | tokens entrada 657618 saída 379578 (raciocínio 357672) | erros 0 inválidas 0
+  600/780 chamadas | US$ 1.2513 | tokens entrada 720484 saída 414070 (raciocínio 390384) | erros 0 inválidas 0
+  650/780 chamadas | US$ 1.3656 | tokens entrada 786761 saída 451835 (raciocínio 426005) | erros 0 inválidas 0
+  700/780 chamadas | US$ 1.4784 | tokens entrada 851371 saída 489205 (raciocínio 461207) | erros 0 inválidas 0
+  750/780 chamadas | US$ 1.5732 | tokens entrada 909828 saída 520098 (raciocínio 490179) | erros 0 inválidas 0
+  780/780 chamadas | US$ 1.6200 | tokens entrada 926295 saída 536828 (raciocínio 505705) | erros 0 inválidas 0
+fim: 780 chamadas nesta execução; custo acumulado US$ 1.6200

@@ -1,0 +1,19 @@
+anthropic/claude-haiku-5.5 (anthropic/claude-haiku-5.5-20261007) condição L: 780 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.0000001', 'completion': '0.0000005', 'web_search': '0.01', 'input_cache_read': '0.00000001', 'input_cache_write': '0.000000125', 'input_cache_write_1h': '0.0000002', 'overrides': [{'min_prompt_tokens': 100000, 'prompt': '0.0000005', 'completion': '0.0000025', 'input_cache_read': '0.00000005', 'input_cache_write': '0.000000625', 'input_cache_write_1h': '0.000001'}]}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['Anthropic']}}
+  50/780 chamadas | US$ 0.0218 | tokens entrada 96412 saída 24241 (raciocínio 19999) | erros 0 inválidas 0
+  100/780 chamadas | US$ 0.0449 | tokens entrada 200284 saída 49654 (raciocínio 41114) | erros 0 inválidas 0
+  150/780 chamadas | US$ 0.0661 | tokens entrada 296617 saída 72782 (raciocínio 60294) | erros 0 inválidas 0
+  200/780 chamadas | US$ 0.0876 | tokens entrada 394129 saída 96368 (raciocínio 79063) | erros 0 inválidas 0
+  250/780 chamadas | US$ 0.1036 | tokens entrada 467708 saída 113618 (raciocínio 92635) | erros 0 inválidas 0
+  300/780 chamadas | US$ 0.1235 | tokens entrada 555134 saída 136028 (raciocínio 110947) | erros 0 inválidas 0
+  350/780 chamadas | US$ 0.1469 | tokens entrada 658855 saída 161959 (raciocínio 132250) | erros 0 inválidas 0
+  400/780 chamadas | US$ 0.1679 | tokens entrada 754437 saída 184891 (raciocínio 151427) | erros 0 inválidas 0
+  450/780 chamadas | US$ 0.1888 | tokens entrada 852307 saída 207219 (raciocínio 169676) | erros 0 inválidas 0
+  500/780 chamadas | US$ 0.2065 | tokens entrada 935799 saída 225837 (raciocínio 184246) | erros 0 inválidas 0
+  550/780 chamadas | US$ 0.2258 | tokens entrada 1018096 saída 247952 (raciocínio 202300) | erros 0 inválidas 0
+  600/780 chamadas | US$ 0.2467 | tokens entrada 1114131 saída 270504 (raciocínio 220815) | erros 0 inválidas 0
+  650/780 chamadas | US$ 0.2685 | tokens entrada 1213691 saída 294306 (raciocínio 240454) | erros 0 inválidas 0
+  700/780 chamadas | US$ 0.2893 | tokens entrada 1311489 saída 316260 (raciocínio 258413) | erros 0 inválidas 0
+  750/780 chamadas | US$ 0.3091 | tokens entrada 1403034 saída 337565 (raciocínio 275316) | erros 0 inválidas 0
+  780/780 chamadas | US$ 0.3163 | tokens entrada 1435560 saída 345446 (raciocínio 280968) | erros 0 inválidas 0
+fim: 780 chamadas nesta execução; custo acumulado US$ 0.3163

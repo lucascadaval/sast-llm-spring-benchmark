@@ -1,0 +1,41 @@
+BenchmarkUtils df4d362fce07222aa36469b0a3a6111909392856 Mon Nov 2 10:08:52 2026 -0500
+CodeQL bundle v2.27.4 () 2026-11-04T01:05:23Z
+SpotBugs 4.10.5 (spotbugs-maven-plugin 4.10.5.0) + FindSecBugs 1.14.0, effort=Max threshold=Low, filtros do Benchmark; JDK 21.0.2 2026-11-04T01:05:28Z
+CodeQL bundle v2.27.4 (CodeQL command-line toolchain release 2.27.4.) em ~/tcc-ferramentas/codeql, sha256 cfdf5392...99e5 2026-11-04T01:05:39Z
+Semgrep 1.182.1 semgrep/semgrep@sha256:451b3d875c00dac7ed5db5293e584a07de11449a409c10b3c2d2652f429630b6 2026-11-04T01:06:04Z config=p/security-audit
+SonarQube Community Build 26.10.0.133078 (sonarqube@sha256:f95aaa90...), sonar-scanner-cli@sha256:38207bba..., perfil padrão (Sonar way) 2026-11-04T01:15:05Z [tentativa 1 falhou no git blame; repetida com sonar.scm.disabled=true]
+SonarQube tentativa 2 iniciada 2026-11-04T03:42:10Z
+SonarQube tentativa 2 interrompida manualmente 2026-11-04T03:42:48Z (computador desligado); relançar
+SonarQube tentativa 3 iniciada 2026-11-04T20:31:59Z
+SonarQube tentativa 3: análise OK em 241 s; SonarReport falhou (HTTP 400 em api/hotspots/search). Tentativa 4 com MANTER_SONAR=1 2026-11-04T20:37:52Z
+SonarReport: parâmetro hotspots/search projectKey->project (API do SonarQube 26.10); relatório gerado 2026-11-04T20:41:53Z; servidor desligado
+Corpus Spring: Semgrep, FindSecBugs, CodeQL e SonarQube executados 2026-11-04T20:52:01Z; SonarQube com bibliotecas em target/dependency; CWEs das regras do SonarQube lidas de sonar-java-plugin-8.44.0.48651 (saidas_brutas/spring/sonarqube_regras_cwe.json)
+Catálogo CWE 5.0 (2026-10-28) cwec_latest.xml.zip sha256 bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc, baixado de cwe.mitre.org em 2026-11-04
+
+== Listas de referência baixadas em 05/11/2026 (sha256) ==
+49a375800fa9519129a7beda6233dab499addfbe7952bfaedb9051654d2ab0db  cwe_top25/top25_2025.html
+874ecee652b3f0b91f953918f681754377d93e05df35a1298543f6de18925e01  cwe_top25/top25_index.html
+e51ca05866f4213489e82484f1f48ed4d779e1809e87f70449806b496a0320cd  owasp_top10_2025/A01_2025-Broken_Access_Control.html
+532fbbd67f3db734b7ed5d47e0263dd3800fce80e22da327123a88f2947017c9  owasp_top10_2025/A02_2025-Security_Misconfiguration.html
+66090225ad8f54a836e5b9e94456243baa7d38b70176f4d720668ef36f3a793d  owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.html
+5b140b4cadf334becc35334278494f98396dc9b5720df6c904688352b51dc834  owasp_top10_2025/A04_2025-Cryptographic_Failures.html
+69d7ec591944699c49b89c544a52cb32adccbfad56c41784ca34fde837822de6  owasp_top10_2025/A05_2025-Injection.html
+cf67ac90b3c088ca4566807fbc4bbd2090bccc81d61f15c0e25190032618195f  owasp_top10_2025/A06_2025-Insecure_Design.html
+9decccf146242740ba34b1c14df7b729ef159274a3533182c6bcefc9f52c8816  owasp_top10_2025/A07_2025-Authentication_Failures.html
+03082e5a3ce031d6d2425927653aca0ad47d474dafb4208862e86b4363d66d85  owasp_top10_2025/A08_2025-Software_or_Data_Integrity_Failures.html
+e8f875d2db062bfd3eb00db65486b30dd64c417357f9346a395cf434b5055f31  owasp_top10_2025/A09_2025-Security_Logging_and_Alerting_Failures.html
+492a7444a58c06ec76af06ed4f89e656804cde6b71f61ba2ed5703a9aa343864  owasp_top10_2025/A10_2025-Mishandling_of_Exceptional_Conditions.html
+1203f554f0770ae735ca70bc9621ae6769d7d159eec74dede39a342bb17bc52d  owasp_top10_2025/index.html
+
+== Licenças das ferramentas baixadas em 19/11/2026 (sha256) ==
+f4637e78a23b768634fad409599e72c81e288286fb0de0a086abe709583beb26  codeql-cli.txt
+66056d06b874e3eb6a22f5fff297e1676a23dc43e8c8b81279c1ef33a6a270df  codeql-queries.txt
+62d785e5bd1dfc072d0520d31c0ba2eba9dfe67e07614d87218f27efe48d16f9  data_download.txt
+da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768  findsecbugs.txt
+1a6466ae5f1c68631bbd13e3f1aa8f380d84219853c08f0456b853fccfacee1d  semgrep-rules.txt
+20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331  semgrep.txt
+b93b383060f0b26e95538455d8a92b0c9bc5bf61c3a1fd42583fc3d535330a03  sonar-java.txt
+da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768  sonarqube.txt
+9b872a8a070b8ad329c4bd380fb1bf0000f564c75023ec8e1e6803f15364b9e9  spotbugs.txt
+b9a803a481623d549e1618c53e9474244c580d287bc9ec8e6fc15926708d3351  semgrep-rules-license-pagina.html
+BenchmarkJava (OWASP) commit 8b67a88d73b2594570fc21150705283de884620b (01/10/2026), com o patch patches/BenchmarkJava_SonarReport_hotspots.patch (registrado em 19/11/2026)

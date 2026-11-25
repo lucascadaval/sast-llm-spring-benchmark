@@ -1,0 +1,32 @@
+% Gerado por experimento/scripts/gerar_tabelas.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\caption{CWEs avaliadas e sua correspondência no OWASP Top 10:2025 e no CWE Top 25 de 2025}\label{tab-cobertura}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sbox0{\begin{tabular}{|l|l|l|l|c|}
+\hline
+\textbf{CWE} & \textbf{Fraqueza} & \textbf{Conjunto} & \textbf{OWASP Top 10:2025} & \textbf{Top 25} \\ \hline
+CWE-22 & \textit{Path traversal} & OWASP e Spring & A01 & 6ª \\ \hline
+CWE-78 & Injeção de comando do SO & OWASP & A05 & 9ª \\ \hline
+CWE-79 & XSS & OWASP e Spring & A05 & 1ª \\ \hline
+CWE-89 & Injeção de SQL & OWASP e Spring & A05 & 2ª \\ \hline
+CWE-90 & Injeção LDAP & OWASP & A05 & -- \\ \hline
+CWE-327 & Algoritmo criptográfico fraco & OWASP & A04 & -- \\ \hline
+CWE-328 & \textit{Hash} fraco & OWASP & A04 & -- \\ \hline
+CWE-330 & Aleatoriedade insuficiente & OWASP & A04 & -- \\ \hline
+CWE-347 & Assinatura não verificada & Spring & A04 & -- \\ \hline
+CWE-501 & Violação de fronteira de confiança & OWASP & A06 & -- \\ \hline
+CWE-502 & Desserialização insegura & Spring & A08 & 15ª \\ \hline
+CWE-614 & \textit{Cookie} sem \textit{Secure} & OWASP & A02 & -- \\ \hline
+CWE-639 & Acesso a objeto por chave do usuário & Spring & A01 & 24ª \\ \hline
+CWE-643 & Injeção XPath & OWASP & A05 & -- \\ \hline
+CWE-862 & Ausência de autorização & Spring & A01 & 4ª \\ \hline
+CWE-915 & Atribuição em massa & Spring & A08 & -- \\ \hline
+CWE-918 & SSRF & Spring & A01 & 22ª \\ \hline
+CWE-942 & CORS permissivo & Spring & A02 & -- \\ \hline
+\end{tabular}}%
+\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Correspondência pelo identificador exato da CWE, segundo as listas oficiais (OWASP Foundation; MITRE). Top 25: posição na lista de 2025. Categorias do OWASP Top 10:2025: A01, Broken Access Control; A02, Security Misconfiguration; A04, Cryptographic Failures; A05, Injection; A06, Insecure Design; A08, Software or Data Integrity Failures.}
+\end{table}

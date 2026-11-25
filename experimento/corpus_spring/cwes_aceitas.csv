@@ -1,0 +1,11 @@
+cwe,aceitas,justificativa
+89,89;564;943,"564 (injeção via Hibernate) é filha de 89; 943 (lógica de consulta) é o pai"
+22,22;23;36;73,"23 e 36 são filhas de 22; 73 (controle externo de nome de arquivo) é a CWE usada por ferramentas para o mesmo padrão"
+79,79;80;81;83;84;85;86;87,"filhas de 79; o pai 74 (Injeção) não é aceito por ser genérico"
+502,502,"sem pai ou filha específicos (913 é genérica)"
+918,918;441,"441 (proxy não intencional) é o pai"
+639,639;566;863;285,"566 é filha de 639; 863 e 285 são os pais (autorização incorreta e imprópria)"
+862,862;425;285,"425 (navegação forçada) é relacionada como acesso sem autorização; 285 é o pai"
+915,915,"sem pai ou filha específicos"
+942,942;183;346,"183 (lista permissiva) é o pai; 346 (validação de origem) é a falha de origem associada"
+347,347;345,"345 (verificação insuficiente de autenticidade) é o pai"

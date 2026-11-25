@@ -1,0 +1,23 @@
+Initializing database at /Users/lucascadaval/tcc-ferramentas/db-spring-app-b.
+Running build command: [mvn, -B, -q, clean, compile, -DskipTests]
+Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b: [mvn, -B, -q, clean, compile, -DskipTests]
+Finalizing database at /Users/lucascadaval/tcc-ferramentas/db-spring-app-b.
+Running pre-finalize script /Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b.
+Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b: [/Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh]
+[2026-11-04 17:48:02] [build-stderr] Scanning for files in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b...
+[2026-11-04 17:48:02] [build-stderr] /Users/lucascadaval/tcc-ferramentas/db-spring-app-b: Indexing files in in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b...
+[2026-11-04 17:48:02] [build-stderr] Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b: [/Users/lucascadaval/tcc-ferramentas/codeql/xml/tools/index-files.sh, /Users/lucascadaval/tcc-ferramentas/db-spring-app-b/working/files-to-index9664231643176804024.list]
+[2026-11-04 17:48:02] [build-stdout] [2026-11-04 17:48:02] [build-stdout] [2026-11-04 17:48:02] [XMLExtractor] Processed 1 files in 32 ms; produced 0 bytes of compressed TRAP
+[2026-11-04 17:48:02] [build-stdout] [2026-11-04 17:48:02] [build-stdout] 17:48:02.676 [main] INFO com.semmle.cli.SimpleExtractor.Stats -- Processed 1 files in 32 ms; produced 0 bytes of compressed TRAP
+[2026-11-04 17:48:03] [build-stderr] Scanning for files in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b...
+[2026-11-04 17:48:03] [build-stderr] /Users/lucascadaval/tcc-ferramentas/db-spring-app-b: Indexing files in in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b...
+[2026-11-04 17:48:03] [build-stderr] Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/corpus_spring/app-b: [/Users/lucascadaval/tcc-ferramentas/codeql/properties/tools/index-files.sh, /Users/lucascadaval/tcc-ferramentas/db-spring-app-b/working/files-to-index16273375126720979025.list]
+[2026-11-04 17:48:03] [build-stdout] [2026-11-04 17:48:03] [build-stdout] [2026-11-04 17:48:03] [PropertiesExtractor] Processed 2 files in 23 ms; produced 0 bytes of compressed TRAP
+Pre-finalize script /Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh completed in 1397 ms.
+Running TRAP import for CodeQL database at /Users/lucascadaval/tcc-ferramentas/db-spring-app-b...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 1.06 MiB; string pool: 4.78 MiB).
+TRAP import complete (1.2s).
+Finished zipping source archive (25.49 KiB).
+Successfully created database at /Users/lucascadaval/tcc-ferramentas/db-spring-app-b.

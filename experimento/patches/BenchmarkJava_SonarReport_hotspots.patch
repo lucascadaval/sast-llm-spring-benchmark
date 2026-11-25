@@ -1,0 +1,13 @@
+diff --git a/src/main/java/org/owasp/benchmark/report/sonarqube/SonarReport.java b/src/main/java/org/owasp/benchmark/report/sonarqube/SonarReport.java
+index c9fb145..ed46792 100644
+--- a/src/main/java/org/owasp/benchmark/report/sonarqube/SonarReport.java
++++ b/src/main/java/org/owasp/benchmark/report/sonarqube/SonarReport.java
+@@ -46,7 +46,7 @@ public class SonarReport {
+                         + allJavaRules,
+                 (result -> issues.addAll(result.issues)));
+         forAllPagesAt(
+-                "hotspots/search?projectKey=" + SONAR_PROJECT,
++                "hotspots/search?project=" + SONAR_PROJECT,
+                 (result -> hotspots.addAll(result.hotspots)));
+ 
+         writeStringToFile(

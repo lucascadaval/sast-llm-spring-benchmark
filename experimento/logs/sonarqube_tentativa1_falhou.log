@@ -1,0 +1,438 @@
+community: Pulling from library/sonarqube
+Digest: sha256:f95aaa9016dd4e92c7d70691167a6d96dbb5d8acffd61eba1cb4335d364a7840
+Status: Image is up to date for sonarqube:community
+docker.io/library/sonarqube:community
+Using default tag: latest
+latest: Pulling from sonarsource/sonar-scanner-cli
+Digest: sha256:38207bba3d98c8ce6f6c051ea2b9f05a24480da78c9ee5945ceafc3d9de02b88
+Status: Image is up to date for sonarsource/sonar-scanner-cli:latest
+docker.io/sonarsource/sonar-scanner-cli:latest
+Creating temporary SonarQube instance...
+04f08d2a6b7ba90ef17c712fc3fc1f6f255ee8370ac9424f81890bd9e9b440a6
+Waiting for SonarQube to start...
+.....
+Waiting for SonarQube to become ready...
+......................
+SonarQube ready. Setting up instance...
+Starting scan... (might take some time!)
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+01:16:55.727 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+01:16:55.747 INFO  Project root configuration file: NONE
+01:16:55.842 INFO  SonarScanner CLI 8.3.1.16491
+01:16:55.925 INFO  Linux 6.10.14-linuxkit amd64
+01:17:01.071 INFO  Communicating with SonarQube Community Build 26.10.0.133078
+01:17:01.082 INFO  JRE provisioning: os[linux], arch[x86_64]
+01:17:08.833 INFO  Starting SonarScanner Engine...
+01:17:08.836 INFO  Java 21.0.12.1 Eclipse Adoptium (64-bit)
+01:17:14.646 INFO  Load global settings
+01:17:15.391 INFO  Load global settings (done) | time=740ms
+01:17:15.408 INFO  Server id: 147B411E-AaGkICb-wBCnD5CHLz3t
+01:17:15.541 INFO  Loading required plugins
+01:17:15.542 INFO  Load plugins index
+01:17:15.775 INFO  Load plugins index (done) | time=230ms
+01:17:15.777 INFO  Load/download plugins
+01:17:16.830 INFO  Load/download plugins (done) | time=1052ms
+01:17:18.862 INFO  Load project settings for component key: 'benchmark'
+01:17:18.994 INFO  Load project settings for component key: 'benchmark' (done) | time=132ms
+01:17:19.110 INFO  Process project properties
+01:17:19.192 INFO  Process project properties (done) | time=80ms
+01:17:19.248 INFO  Project key: benchmark
+01:17:19.251 INFO  Base dir: /benchmark
+01:17:19.252 INFO  Working dir: /tmp/.scannerwork
+01:17:19.941 INFO  Load quality profiles
+01:17:20.872 INFO  Load quality profiles (done) | time=913ms
+01:17:21.538 INFO  Load active rules
+01:17:23.713 INFO  Load active rules (done) | time=2160ms
+01:17:23.810 INFO  Load analysis cache
+01:17:23.902 INFO  Load analysis cache (404) | time=90ms
+01:17:24.727 INFO  Preprocessing files...
+01:17:34.913 INFO  Preprocessed 0 files
+01:17:40.598 INFO  4 languages detected in 5554 preprocessed files (done) | time=15877ms
+01:17:40.599 INFO  3 files ignored because of inclusion/exclusion patterns
+01:17:40.600 INFO  1 file ignored because of scm ignore settings
+01:17:40.624 INFO  Loading plugins for detected languages
+01:17:40.625 INFO  Load/download plugins
+01:17:42.774 INFO  Load/download plugins (done) | time=2147ms
+01:17:44.075 INFO  Load project repositories
+01:17:44.827 INFO  Load project repositories (done) | time=740ms
+01:17:45.245 INFO  Indexing files...
+01:17:45.246 INFO  Project configuration:
+01:17:45.259 INFO    Excluded sources: results/**, scorecard/**, scripts/**, tools/**, VMs/**, **/*.js
+01:17:45.772 INFO  5554 files indexed (done) | time=520ms
+01:17:45.798 INFO  Quality profile for css: Sonar way core
+01:17:45.799 INFO  Quality profile for java: Sonar way core
+01:17:45.802 INFO  Quality profile for web: Sonar way core
+01:17:45.805 INFO  Quality profile for xml: Sonar way core
+01:17:45.807 INFO  ------------- Run sensors on module benchmark
+01:17:46.487 INFO  Load metrics repository
+01:17:46.717 INFO  Load metrics repository (done) | time=228ms
+01:17:48.909 INFO  Reflections took 337 ms to scan 1 urls, producing 30 keys and 303 values
+01:17:50.121 INFO  Sensor JavaSensor [java]
+01:17:50.176 INFO  Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+01:17:50.188 INFO  Using ECJ batch to parse 2766 Main java source files with batch size 156 KB.
+01:17:51.278 INFO  Starting batch processing.
+01:17:54.200 INFO  The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+01:18:01.363 INFO  0% analyzed
+01:18:17.605 INFO  2% analyzed
+01:18:37.196 INFO  3% analyzed
+01:18:47.314 INFO  3% analyzed
+01:18:54.591 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00999.java (11779ms, 4186B)
+    src/main/java/org/owasp/benchmark/helpers/HibernateUtil.java (1641ms, 11650B)
+01:19:15.665 INFO  4% analyzed
+01:19:25.708 INFO  4% analyzed
+01:19:35.761 INFO  4% analyzed
+01:19:46.229 INFO  5% analyzed
+01:19:55.923 INFO  5% analyzed
+01:20:06.115 INFO  5% analyzed
+01:20:08.537 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/helpers/ExpressionEvaluator.java (21468ms, 1672B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00554.java (4993ms, 2569B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01209.java (3713ms, 3579B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01855.java (3624ms, 5409B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00601.java (3330ms, 3124B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01654.java (2279ms, 6332B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01194.java (2191ms, 3709B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00443.java (1806ms, 7245B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00094.java (1627ms, 5863B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01719.java (1436ms, 4361B)
+01:20:23.144 INFO  6% analyzed
+01:20:33.148 INFO  6% analyzed
+01:20:43.926 INFO  6% analyzed
+01:20:54.061 INFO  6% analyzed
+01:21:04.145 INFO  6% analyzed
+01:21:07.024 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02352.java (6719ms, 3070B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00152.java (2682ms, 2585B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01636.java (2579ms, 8406B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01252.java (2167ms, 2865B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01008.java (2117ms, 4450B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01001.java (2051ms, 3986B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02542.java (1941ms, 2821B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01435.java (1773ms, 4763B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00536.java (1435ms, 4951B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01959.java (1205ms, 3061B)
+01:21:18.192 INFO  7% analyzed
+01:21:28.288 INFO  7% analyzed
+01:21:38.246 INFO  7% analyzed
+01:21:49.301 INFO  7% analyzed
+01:21:59.992 INFO  7% analyzed
+01:22:00.325 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01442.java (8665ms, 3901B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02614.java (6065ms, 6047B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00120.java (2233ms, 7435B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00852.java (2149ms, 4885B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00245.java (1689ms, 6578B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00633.java (1355ms, 5381B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01518.java (1268ms, 5825B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00170.java (1248ms, 4618B)
+01:22:11.374 INFO  8% analyzed
+01:22:21.385 INFO  9% analyzed
+01:22:30.669 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00568.java (2442ms, 3465B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00856.java (1908ms, 6570B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01902.java (1332ms, 5328B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01805.java (1124ms, 3599B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00683.java (1062ms, 4027B)
+01:22:41.344 INFO  10% analyzed
+01:22:52.029 INFO  10% analyzed
+01:22:57.055 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/service/pojo/XMLMessage.java (2897ms, 1246B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01004.java (1587ms, 4476B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01158.java (1005ms, 3969B)
+01:23:07.585 INFO  11% analyzed
+01:23:25.745 INFO  12% analyzed
+01:23:35.773 INFO  13% analyzed
+01:23:47.048 INFO  13% analyzed
+01:23:49.654 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01310.java (9451ms, 3095B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00332.java (1442ms, 4181B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00235.java (1280ms, 4638B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01916.java (1003ms, 2317B)
+01:24:01.968 INFO  14% analyzed
+01:24:12.017 INFO  14% analyzed
+01:24:19.283 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01877.java (2367ms, 4436B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02434.java (1797ms, 5453B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01457.java (1753ms, 3635B)
+01:24:29.649 INFO  15% analyzed
+01:24:45.681 INFO  17% analyzed
+01:24:59.297 INFO  18% analyzed
+01:25:09.971 INFO  18% analyzed
+01:25:19.992 INFO  18% analyzed
+01:25:30.000 INFO  18% analyzed
+01:25:30.469 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01029.java (13718ms, 4276B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01960.java (2672ms, 2711B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02588.java (1613ms, 4472B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02661.java (1249ms, 5627B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01147.java (1035ms, 7911B)
+01:25:41.070 INFO  19% analyzed
+01:26:00.072 INFO  21% analyzed
+01:26:17.929 INFO  22% analyzed
+01:26:28.012 INFO  22% analyzed
+01:26:38.349 INFO  22% analyzed
+01:26:48.187 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01288.java (10343ms, 3216B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01127.java (3106ms, 5182B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02639.java (1360ms, 5275B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01565.java (1249ms, 5650B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01474.java (1231ms, 3643B)
+01:26:58.786 INFO  24% analyzed
+01:27:15.733 INFO  25% analyzed
+01:27:25.764 INFO  25% analyzed
+01:27:26.668 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01364.java (1780ms, 3063B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01680.java (1528ms, 5474B)
+01:27:37.767 INFO  26% analyzed
+01:27:54.903 INFO  27% analyzed
+01:28:14.475 INFO  29% analyzed
+01:28:24.349 INFO  29% analyzed
+01:28:36.200 INFO  30% analyzed
+01:28:46.352 INFO  30% analyzed
+01:28:51.135 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/helpers/PropertiesManager.java (5398ms, 3690B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01976.java (1531ms, 7911B)
+01:29:11.484 INFO  33% analyzed
+01:29:23.444 INFO  34% analyzed
+01:29:38.795 INFO  35% analyzed
+01:29:51.941 INFO  37% analyzed
+01:30:07.112 INFO  38% analyzed
+01:30:17.108 INFO  38% analyzed
+01:30:25.829 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01448.java (8834ms, 5465B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01279.java (2650ms, 4369B)
+01:30:36.839 INFO  39% analyzed
+01:30:54.649 INFO  41% analyzed
+01:31:06.833 INFO  42% analyzed
+01:31:25.070 INFO  43% analyzed
+01:31:35.085 INFO  43% analyzed
+01:31:42.826 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02672.java (10441ms, 5479B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00818.java (2250ms, 5190B)
+01:31:54.711 INFO  45% analyzed
+01:32:04.508 INFO  45% analyzed
+01:32:08.527 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/helpers/LDAPManager.java (2133ms, 5390B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00586.java (1534ms, 3165B)
+01:32:19.257 INFO  46% analyzed
+01:32:37.620 INFO  48% analyzed
+01:32:47.657 INFO  48% analyzed
+01:32:49.815 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02080.java (6828ms, 5298B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00311.java (1488ms, 3282B)
+01:33:00.622 INFO  49% analyzed
+01:33:21.314 INFO  52% analyzed
+01:33:34.150 INFO  53% analyzed
+01:33:44.967 INFO  54% analyzed
+01:33:56.847 INFO  55% analyzed
+01:34:06.953 INFO  56% analyzed
+01:34:13.776 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01365.java (5736ms, 3204B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02389.java (2432ms, 4526B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00423.java (1665ms, 4453B)
+01:34:24.921 INFO  57% analyzed
+01:34:37.878 INFO  58% analyzed
+01:34:52.757 INFO  60% analyzed
+01:35:06.366 INFO  61% analyzed
+01:35:23.738 INFO  62% analyzed
+01:35:37.522 INFO  64% analyzed
+01:35:49.452 INFO  65% analyzed
+01:36:01.302 INFO  66% analyzed
+01:36:11.435 INFO  66% analyzed
+01:36:21.440 INFO  66% analyzed
+01:36:31.816 INFO  66% analyzed
+01:36:35.393 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01491.java (9835ms, 6476B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01867.java (9270ms, 6240B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00383.java (2529ms, 3163B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02299.java (1396ms, 5624B)
+01:36:47.459 INFO  68% analyzed
+01:36:59.571 INFO  68% analyzed
+01:37:09.650 INFO  68% analyzed
+01:37:19.726 INFO  69% analyzed
+01:37:29.636 INFO  69% analyzed
+01:37:31.926 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/helpers/DatabaseHelper.java (9480ms, 15475B)
+    src/main/java/org/owasp/benchmark/helpers/DataBaseServer.java (2152ms, 3973B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00779.java (1970ms, 8369B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00847.java (1296ms, 3853B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01401.java (1124ms, 6286B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01774.java (1003ms, 2770B)
+01:37:42.554 INFO  70% analyzed
+01:37:52.840 INFO  70% analyzed
+01:37:55.505 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02659.java (3171ms, 7256B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01603.java (1420ms, 5717B)
+01:38:06.796 INFO  71% analyzed
+01:38:16.820 INFO  71% analyzed
+01:38:26.839 INFO  72% analyzed
+01:38:27.041 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01484.java (7986ms, 7812B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02580.java (4704ms, 3283B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01369.java (1146ms, 6531B)
+01:38:46.502 INFO  74% analyzed
+01:39:05.045 INFO  75% analyzed
+01:39:53.830 INFO  82% analyzed
+01:40:03.871 INFO  82% analyzed
+01:40:05.606 INFO  Slowest analyzed files (batch mode enabled):
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00081.java (5403ms, 4963B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00379.java (3386ms, 3234B)
+    src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01700.java (2198ms, 6591B)
+01:40:22.263 INFO  85% analyzed
+01:40:36.202 INFO  86% analyzed
+01:40:51.389 INFO  87% analyzed
+01:41:03.497 INFO  89% analyzed
+01:41:15.028 INFO  90% analyzed
+01:41:25.709 INFO  91% analyzed
+01:41:55.705 INFO  95% analyzed
+01:42:25.367 INFO  100% analyzed
+01:42:25.398 INFO  Batch processing: Done.
+01:42:25.443 INFO  Did not optimize analysis for any files, performed a full analysis for all 2766 files.
+01:42:25.720 WARN  Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.
+01:42:26.490 WARN  Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.
+01:42:26.503 WARN  Use of preview features have been detected during analysis. Enable DEBUG mode to see them.
+01:42:26.530 INFO  No "Test" source files to scan.
+01:42:26.531 INFO  No "Generated" source files to scan.
+01:42:26.563 INFO  Sensor JavaSensor [java] (done) | time=1476442ms
+01:42:26.564 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+01:42:28.278 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=1711ms
+01:42:28.283 INFO  Sensor SurefireSensor [java]
+01:42:28.316 INFO  parsing [/benchmark/target/surefire-reports]
+01:42:28.337 INFO  Sensor SurefireSensor [java] (done) | time=52ms
+01:42:28.340 INFO  Sensor HTML [web]
+01:46:23.911 INFO  Sensor HTML [web] (done) | time=235361ms
+01:46:24.145 INFO  Sensor XML Sensor [xml]
+01:46:26.074 INFO  21 source files to be analyzed
+01:46:36.205 INFO  12/21 files analyzed, current file: src/main/resources/hibernate.cfg.xml
+01:46:39.134 INFO  21/21 source files have been analyzed
+01:46:39.135 INFO  Sensor XML Sensor [xml] (done) | time=15351ms
+01:46:39.138 INFO  Sensor JaCoCo XML Report Importer [jacoco]
+01:46:39.476 INFO  'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+01:46:39.717 INFO  No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+01:46:39.782 INFO  Sensor JaCoCo XML Report Importer [jacoco] (done) | time=577ms
+01:46:39.787 INFO  Sensor IaC hadolint report Sensor [iac]
+01:46:39.825 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=64ms
+01:46:39.887 INFO  Sensor Java Config Sensor [iac]
+01:46:39.942 INFO  There are no files to be analyzed for the Java language
+01:46:39.944 INFO  Sensor Java Config Sensor [iac] (done) | time=72ms
+01:46:39.950 INFO  Sensor IaC Docker Sensor [iac]
+01:46:42.362 INFO  There are no files to be analyzed for the Docker language
+01:46:42.368 INFO  Sensor IaC Docker Sensor [iac] (done) | time=2450ms
+01:46:42.369 INFO  Sensor TextAndSecretsSensor [text]
+01:46:43.734 INFO  Available processors: 10
+01:46:43.752 INFO  Using 10 threads for analysis.
+01:46:57.202 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+01:46:58.514 INFO  Start fetching files for the text and secrets analysis
+01:47:00.470 INFO  Using Git CLI to retrieve dirty files
+01:47:09.423 INFO  Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+01:47:09.457 INFO  Starting the text and secrets analysis
+01:47:09.490 INFO  5548 source files to be analyzed for the text and secrets analysis
+01:47:19.638 INFO  3052/5548 files analyzed, current files: src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01038.java, src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02648.java, src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00441.java, ...
+01:47:23.703 INFO  5548/5548 source files have been analyzed for the text and secrets analysis
+01:47:23.945 INFO  Sensor TextAndSecretsSensor [text] (done) | time=41591ms
+01:47:24.038 INFO  ------------- Run sensors on project
+01:47:32.346 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+01:47:32.356 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=19ms
+01:47:32.358 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+01:47:37.184 INFO  Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+01:47:37.196 INFO  Deploy location /opt/sonar-scanner/.sonar/js/node-runtime, tagetRuntime: /opt/sonar-scanner/.sonar/js/node-runtime/node,  version: /opt/sonar-scanner/.sonar/js/node-runtime/version.txt
+01:48:04.513 INFO  Using embedded Node.js runtime.
+01:48:04.528 INFO  Using Node.js executable: '/opt/sonar-scanner/.sonar/js/node-runtime/node'.
+01:49:22.741 INFO  Memory configuration: OS (11949 MB), Node.js (2240 MB).
+01:49:22.967 INFO  gRPC analyze-project server listening on 127.0.0.1:44247
+01:49:34.538 INFO  Plugin version: [14.0.0.46108]
+01:51:59.620 INFO  Found 0 tsconfig.json file(s): []
+01:55:14.020 INFO  2756 source files to be analyzed
+01:55:14.478 INFO  2756/2756 source files have been analyzed
+01:55:14.639 INFO  Hit the cache for 0 out of 2753
+01:55:14.720 INFO  Miss the cache for 2753 out of 2753: ANALYSIS_MODE_INELIGIBLE [2753/2753]
+01:55:14.734 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=462351ms
+01:55:14.773 INFO  Sensor IaC Project Sensor [iac]
+01:55:14.993 INFO  Sensor IaC Project Sensor [iac] (done) | time=229ms
+01:55:15.005 INFO  Sensor JavaProjectSensor [java]
+01:55:15.121 INFO  Sensor JavaProjectSensor [java] (done) | time=151ms
+01:55:15.123 INFO  Sensor Zero Coverage Sensor
+01:55:20.077 INFO  Sensor Zero Coverage Sensor (done) | time=4954ms
+01:55:20.080 INFO  Sensor Java CPD Block Indexer
+01:55:46.272 INFO  Sensor Java CPD Block Indexer (done) | time=26089ms
+01:55:46.283 INFO  ------------- Gather SCA dependencies on project
+01:55:48.130 INFO  Dependency analysis skipped
+01:55:48.548 INFO  SCM Publisher SCM provider for this project is: git
+01:55:48.608 INFO  SCM Publisher 5543 source files to be analyzed
+01:55:49.259 WARN  Thread[#162,ForkJoinPool.commonPool-worker-1,5,main]: got smaller file timestamp on /benchmark (/run/host_mark/Users), /benchmark/.git: 2026-11-04T01:55:49Z < 2026-11-04T01:55:49.221968231Z. Aborting measurement at resolution PT0.778031769S.
+01:55:59.459 INFO  
+01:56:09.417 INFO  
+01:56:19.451 INFO  
+01:56:31.033 INFO  
+01:56:42.572 INFO  
+01:56:54.658 INFO  
+01:57:04.903 INFO  
+01:57:14.876 INFO  
+01:57:24.906 INFO  
+01:57:34.925 INFO  
+01:57:45.231 INFO  
+01:57:55.319 INFO  
+01:58:05.450 INFO  
+01:58:15.444 INFO  
+01:58:26.201 INFO  
+01:58:36.534 INFO  
+01:58:46.615 INFO  
+01:58:56.652 INFO  
+01:59:06.651 INFO  
+01:59:16.680 INFO  
+01:59:17.308 INFO  SCM Publisher 0/5543 source files have been analyzed (done) | time=208646ms
+01:59:22.121 ERROR Error during SonarScanner Engine execution
+java.lang.IllegalStateException: java.util.concurrent.ExecutionException: java.lang.IllegalStateException: org.eclipse.jgit.errors.MissingObjectException: Missing blob 34c82096ba8bc1b35e854522226ae1b18dff3ae4
+	at org.sonar.scm.git.blame.FileBlamer.waitForTasks(FileBlamer.java:317)
+	at org.sonar.scm.git.blame.FileBlamer.blameWithFileDiffs(FileBlamer.java:290)
+	at org.sonar.scm.git.blame.FileBlamer.blameParent(FileBlamer.java:132)
+	at org.sonar.scm.git.blame.BlameGenerator.process(BlameGenerator.java:168)
+	at org.sonar.scm.git.blame.BlameGenerator.generateBlame(BlameGenerator.java:152)
+	at org.sonar.scm.git.blame.RepositoryBlameCommand.call(RepositoryBlameCommand.java:149)
+	at org.sonar.scm.git.CompositeBlameCommand.blameWithFilesGitCommand(CompositeBlameCommand.java:222)
+	at org.sonar.scm.git.CompositeBlameCommand.blame(CompositeBlameCommand.java:111)
+	at org.sonar.scanner.scm.ScmPublisher.publish(ScmPublisher.java:87)
+	at org.sonar.scanner.scan.SpringProjectScanContainer.doAfterStart(SpringProjectScanContainer.java:218)
+	at org.sonar.scanner.spring.SpringComponentContainer.startComponents(SpringComponentContainer.java:205)
+	at org.sonar.scanner.spring.SpringComponentContainer.execute(SpringComponentContainer.java:184)
+	at org.sonar.scanner.bootstrap.SpringScannerContainer.doAfterStart(SpringScannerContainer.java:392)
+	at org.sonar.scanner.spring.SpringComponentContainer.startComponents(SpringComponentContainer.java:205)
+	at org.sonar.scanner.spring.SpringComponentContainer.execute(SpringComponentContainer.java:184)
+	at org.sonar.scanner.bootstrap.SpringGlobalContainer.doAfterStart(SpringGlobalContainer.java:150)
+	at org.sonar.scanner.spring.SpringComponentContainer.startComponents(SpringComponentContainer.java:205)
+	at org.sonar.scanner.spring.SpringComponentContainer.execute(SpringComponentContainer.java:184)
+	at org.sonar.scanner.bootstrap.ServerScannerEngineRunner.runSpringContainer(ServerScannerEngineRunner.java:35)
+	at org.sonar.scanner.bootstrap.AbstractScannerEngineRunner.execute(AbstractScannerEngineRunner.java:69)
+	at org.sonar.scanner.bootstrap.AbstractScannerEngineRunner.execute(AbstractScannerEngineRunner.java:51)
+	at org.sonar.scanner.bootstrap.ScannerMain.runScannerEngine(ScannerMain.java:144)
+	at org.sonar.scanner.bootstrap.ScannerMain.run(ScannerMain.java:65)
+	at org.sonar.scanner.bootstrap.ScannerMain.main(ScannerMain.java:45)
+Caused by: java.util.concurrent.ExecutionException: java.lang.IllegalStateException: org.eclipse.jgit.errors.MissingObjectException: Missing blob 34c82096ba8bc1b35e854522226ae1b18dff3ae4
+	at java.base/java.util.concurrent.FutureTask.report(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.get(Unknown Source)
+	at org.sonar.scm.git.blame.FileBlamer.waitForTasks(FileBlamer.java:311)
+	... 23 common frames omitted
+Caused by: java.lang.IllegalStateException: org.eclipse.jgit.errors.MissingObjectException: Missing blob 34c82096ba8bc1b35e854522226ae1b18dff3ae4
+	at org.sonar.scm.git.blame.BlobReader.loadText(BlobReader.java:76)
+	at org.sonar.scm.git.blame.FileBlamer.splitBlameWithParent(FileBlamer.java:344)
+	at org.sonar.scm.git.blame.FileBlamer.lambda$blameWithFileDiffs$1(FileBlamer.java:279)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.eclipse.jgit.errors.MissingObjectException: Missing blob 34c82096ba8bc1b35e854522226ae1b18dff3ae4
+	at org.eclipse.jgit.internal.storage.file.WindowCursor.open(WindowCursor.java:154)
+	at org.sonar.scm.git.blame.BlobReader.loadText(BlobReader.java:133)
+	at org.sonar.scm.git.blame.BlobReader.loadText(BlobReader.java:73)
+	... 6 common frames omitted
+
+01:59:22.299 INFO  EXECUTION FAILURE
+01:59:22.328 INFO  Total time: 42:26.603s
+Waiting for SonarQube CE to finish task...
+.................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................

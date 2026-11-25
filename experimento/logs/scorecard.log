@@ -1,0 +1,27 @@
+INFO: YAML Scoring config file found and loaded.
+Deleting previously generated scorecard files in: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard
+Read expected results from file: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/expectedresults-1.2.csv
+2740 results found.
+
+Analyzing results from Benchmark_1.2-codeql-v2.27.4-java-code-scanning.sarif
+Actual results file generated: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_CodeQL_v2.27.4-java-code.csv
+
+Analyzing results from Benchmark_1.2-findsecbugs-v1.14.0-spotbugs-v4.10.5.xml
+Actual results file generated: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_SBwFindSecBugs_v4.10.5.csv
+
+Analyzing results from Benchmark_1.2-sonarqube-v26.10.0.133078.json
+Actual results file generated: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_SonarQube_v26.10.0.133078.csv
+
+Analyzing results from Benchmark_1.2-codeql-v2.27.4-java-security-extended.sarif
+Actual results file generated: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_CodeQL_v2.27.4-java-security.csv
+
+Analyzing results from Benchmark_1.2-Semgrep-v1.182.1.sarif
+Actual results file generated: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_Semgrep_OSS_v1.182.1.csv
+Tool scorecards computed.
+Vulnerability scorecards computed.
+Scorecard written to: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_CodeQL_v2.27.4-java-code.html
+Scorecard written to: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_CodeQL_v2.27.4-java-security.html
+Scorecard written to: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_SBwFindSecBugs_v4.10.5.html
+Scorecard written to: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_Semgrep_OSS_v1.182.1.html
+Scorecard written to: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/pontuacao/scorecard/Benchmark_v1.2_Scorecard_for_SonarQube_v26.10.0.133078.html
+Benchmark scorecards complete.

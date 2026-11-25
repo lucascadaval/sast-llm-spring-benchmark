@@ -1,0 +1,171 @@
+Initializing database at /Users/lucascadaval/tcc-ferramentas/db-benchmark.
+Running build command: [mvn, -B, clean, package, -DskipTests]
+Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava: [mvn, -B, clean, package, -DskipTests]
+[2026-11-03 22:09:47] [build-stdout] [INFO] BuildTimeEventSpy is registered.
+[2026-11-03 22:09:47] [build-stdout] [INFO] Scanning for projects...
+[2026-11-03 22:09:48] [build-stdout] [INFO] 
+[2026-11-03 22:09:48] [build-stdout] [INFO] ------------------------< org.owasp:benchmark >-------------------------
+[2026-11-03 22:09:48] [build-stdout] [INFO] Building OWASP Benchmark for Java 1.2
+[2026-11-03 22:09:48] [build-stdout] [INFO]   from pom.xml
+[2026-11-03 22:09:48] [build-stdout] [INFO] --------------------------------[ war ]---------------------------------
+[2026-11-03 22:09:49] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.0/maven-surefire-plugin-3.6.0.pom
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.0/maven-surefire-plugin-3.6.0.pom (4.3 kB at 4.4 kB/s)
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.6.0/surefire-3.6.0.pom
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.6.0/surefire-3.6.0.pom (21 kB at 289 kB/s)
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.0/maven-surefire-plugin-3.6.0.jar
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.0/maven-surefire-plugin-3.6.0.jar (49 kB at 603 kB/s)
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-war-plugin/3.5.1/maven-war-plugin-3.5.1.pom
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-war-plugin/3.5.1/maven-war-plugin-3.5.1.pom (9.5 kB at 118 kB/s)
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-war-plugin/3.5.1/maven-war-plugin-3.5.1.jar
+[2026-11-03 22:09:50] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-war-plugin/3.5.1/maven-war-plugin-3.5.1.jar (83 kB at 933 kB/s)
+[2026-11-03 22:09:52] [build-stdout] [INFO] 
+[2026-11-03 22:09:52] [build-stdout] [INFO] --- clean:3.5.0:clean (default-clean) @ benchmark ---
+[2026-11-03 22:09:53] [build-stdout] [INFO] Deleting /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava/target
+[2026-11-03 22:09:54] [build-stdout] [INFO] 
+[2026-11-03 22:09:54] [build-stdout] [INFO] --- enforcer:3.6.3:enforce (enforce-bytecode-version) @ benchmark ---
+[2026-11-03 22:09:57] [build-stdout] [INFO] Rule 0: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[2026-11-03 22:09:57] [build-stdout] [INFO] 
+[2026-11-03 22:09:57] [build-stdout] [INFO] --- enforcer:3.6.3:enforce (enforce-jdk-version) @ benchmark ---
+[2026-11-03 22:09:57] [build-stdout] [INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[2026-11-03 22:09:57] [build-stdout] [INFO] 
+[2026-11-03 22:09:57] [build-stdout] [INFO] --- resources:3.5.0:resources (default-resources) @ benchmark ---
+[2026-11-03 22:09:58] [build-stdout] [INFO] Copying 18 resources from src/main/resources to target/classes
+[2026-11-03 22:09:58] [build-stdout] [INFO] 
+[2026-11-03 22:09:58] [build-stdout] [INFO] --- compiler:3.16.0:compile (default-compile) @ benchmark ---
+[2026-11-03 22:09:59] [build-stdout] [INFO] Recompiling the module because of changed source code.
+[2026-11-03 22:09:59] [build-stdout] [INFO] Compiling 2766 source files with javac [forked debug release 8] to target/classes
+[2026-11-03 22:12:24] [build-stdout] [WARNING] [options] source value 8 is obsolete and will be removed in a future release
+[2026-11-03 22:12:24] [build-stdout] [WARNING] [options] target value 8 is obsolete and will be removed in a future release
+[2026-11-03 22:12:24] [build-stdout] [WARNING] [options] To suppress warnings about obsolete options, use -Xlint:-options.
+[2026-11-03 22:12:24] [build-stdout] [INFO] Some input files use or override a deprecated API.
+[2026-11-03 22:12:24] [build-stdout] [INFO] Recompile with -Xlint:deprecation for details.
+[2026-11-03 22:12:24] [build-stdout] [INFO] 
+[2026-11-03 22:12:24] [build-stdout] [INFO] --- spotless:3.10.3:apply (spotless-apply) @ benchmark ---
+[2026-11-03 22:12:26] [build-stdout] [INFO] Index file does not exist. Fallback to an empty index
+[2026-11-03 22:12:26] [build-stdout] [INFO] 
+[2026-11-03 22:12:26] [build-stdout] [INFO] --- resources:3.5.0:testResources (default-testResources) @ benchmark ---
+[2026-11-03 22:12:26] [build-stdout] [INFO] skip non existing resourceDirectory /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava/src/test/resources
+[2026-11-03 22:12:26] [build-stdout] [INFO] 
+[2026-11-03 22:12:26] [build-stdout] [INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ benchmark ---
+[2026-11-03 22:12:26] [build-stdout] [INFO] No sources to compile
+[2026-11-03 22:12:26] [build-stdout] [INFO] 
+[2026-11-03 22:12:26] [build-stdout] [INFO] --- surefire:3.6.0:test (default-test) @ benchmark ---
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.0/surefire-api-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.0/surefire-api-3.6.0.pom (3.0 kB at 54 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.0/surefire-logger-api-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.0/surefire-logger-api-3.6.0.pom (2.9 kB at 42 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.0/surefire-shared-utils-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.0/surefire-shared-utils-3.6.0.pom (4.0 kB at 54 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.0/surefire-extensions-api-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.0/surefire-extensions-api-3.6.0.pom (3.1 kB at 57 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.0/maven-surefire-common-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.0/maven-surefire-common-3.6.0.pom (6.5 kB at 142 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.0/surefire-booter-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.0/surefire-booter-3.6.0.pom (4.2 kB at 72 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.0/surefire-extensions-spi-3.6.0.pom
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.0/surefire-extensions-spi-3.6.0.pom (1.7 kB at 30 kB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.0/surefire-api-3.6.0.jar
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.0/surefire-api-3.6.0.jar (177 kB at 2.5 MB/s)
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.0/surefire-logger-api-3.6.0.jar
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.0/surefire-shared-utils-3.6.0.jar
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.0/surefire-extensions-api-3.6.0.jar
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.0/maven-surefire-common-3.6.0.jar
+[2026-11-03 22:12:26] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.0/surefire-booter-3.6.0.jar
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.0/surefire-extensions-api-3.6.0.jar (27 kB at 426 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.0/surefire-extensions-spi-3.6.0.jar
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.0/surefire-extensions-spi-3.6.0.jar (8.3 kB at 60 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.0/surefire-logger-api-3.6.0.jar (13 kB at 57 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.0/maven-surefire-common-3.6.0.jar (331 kB at 1.2 MB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.0/surefire-booter-3.6.0.jar (122 kB at 413 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.0/surefire-shared-utils-3.6.0.jar (3.0 MB at 7.8 MB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Tests are skipped.
+[2026-11-03 22:12:27] [build-stdout] [INFO] 
+[2026-11-03 22:12:27] [build-stdout] [INFO] --- war:3.5.1:war (default-war) @ benchmark ---
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-mapping/3.0.0/maven-mapping-3.0.0.pom
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-mapping/3.0.0/maven-mapping-3.0.0.pom (4.1 kB at 59 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.9.11/maven-core-3.9.11.pom
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.9.11/maven-core-3.9.11.pom (7.6 kB at 126 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.9.11/maven-3.9.11.pom
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.9.11/maven-3.9.11.pom (29 kB at 489 kB/s)
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.9.11/maven-model-3.9.11.pom
+[2026-11-03 22:12:27] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.9.11/maven-model-3.9.11.pom (2.7 kB at 38 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.9.11/maven-settings-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.9.11/maven-settings-3.9.11.pom (1.8 kB at 36 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.9.11/maven-settings-builder-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.9.11/maven-settings-builder-3.9.11.pom (2.5 kB at 49 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-builder-support/3.9.11/maven-builder-support-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-builder-support/3.9.11/maven-builder-support-3.9.11.pom (1.4 kB at 17 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-sec-dispatcher/2.0/plexus-sec-dispatcher-2.0.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-sec-dispatcher/2.0/plexus-sec-dispatcher-2.0.pom (3.2 kB at 66 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-cipher/2.0/plexus-cipher-2.0.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-cipher/2.0/plexus-cipher-2.0.pom (4.4 kB at 94 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.9.11/maven-repository-metadata-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.9.11/maven-repository-metadata-3.9.11.pom (2.1 kB at 39 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.11/maven-artifact-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.11/maven-artifact-3.9.11.pom (2.2 kB at 43 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.9.11/maven-plugin-api-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.9.11/maven-plugin-api-3.9.11.pom (2.9 kB at 51 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.9.0/plexus-classworlds-2.9.0.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.9.0/plexus-classworlds-2.9.0.pom (7.1 kB at 137 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.9.11/maven-model-builder-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.9.11/maven-model-builder-3.9.11.pom (3.7 kB at 80 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M4/org.eclipse.sisu.inject-0.9.0.M4.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M4/org.eclipse.sisu.inject-0.9.0.M4.pom (18 kB at 345 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-resolver-provider/3.9.11/maven-resolver-provider-3.9.11.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-resolver-provider/3.9.11/maven-resolver-provider-3.9.11.pom (4.5 kB at 74 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.24/maven-resolver-api-1.9.24.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.24/maven-resolver-api-1.9.24.pom (2.2 kB at 44 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.9.24/maven-resolver-1.9.24.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.9.24/maven-resolver-1.9.24.pom (25 kB at 490 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-spi/1.9.24/maven-resolver-spi-1.9.24.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-spi/1.9.24/maven-resolver-spi-1.9.24.pom (2.1 kB at 42 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.24/maven-resolver-util-1.9.24.pom
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.24/maven-resolver-util-1.9.24.pom (2.2 kB at 42 kB/s)
+[2026-11-03 22:12:28] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-impl/1.9.24/maven-resolver-impl-1.9.24.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-impl/1.9.24/maven-resolver-impl-1.9.24.pom (4.2 kB at 84 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-named-locks/1.9.24/maven-resolver-named-locks-1.9.24.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-named-locks/1.9.24/maven-resolver-named-locks-1.9.24.pom (2.6 kB at 40 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/5.1.0/guice-5.1.0.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/inject/guice/5.1.0/guice-5.1.0.pom (8.9 kB at 129 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/inject/guice-parent/5.1.0/guice-parent-5.1.0.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/inject/guice-parent/5.1.0/guice-parent-5.1.0.pom (18 kB at 306 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/google/5/google-5.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/google/5/google-5.pom (2.5 kB at 49 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.pom (9.6 kB at 178 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.8-jre/guava-parent-33.4.8-jre.pom
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.8-jre/guava-parent-33.4.8-jre.pom (25 kB at 439 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-mapping/3.0.0/maven-mapping-3.0.0.jar
+[2026-11-03 22:12:29] [build-stdout] [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-mapping/3.0.0/maven-mapping-3.0.0.jar (11 kB at 186 kB/s)
+[2026-11-03 22:12:29] [build-stdout] [INFO] Packaging webapp
+[2026-11-03 22:12:29] [build-stdout] [INFO] Assembling webapp [benchmark] in [/Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava/target/benchmark]
+[2026-11-03 22:12:29] [build-stdout] [INFO] Processing war project
+[2026-11-03 22:12:29] [build-stdout] [INFO] Copying webapp resources [/Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava/src/main/webapp]
+[2026-11-03 22:12:35] [build-stdout] [INFO] Building war: /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava/target/benchmark.war
+[2026-11-03 22:12:37] [build-stdout] [INFO] ------------------------------------------------------------------------
+[2026-11-03 22:12:37] [build-stdout] [INFO] BUILD SUCCESS
+[2026-11-03 22:12:37] [build-stdout] [INFO] ------------------------------------------------------------------------
+[2026-11-03 22:12:37] [build-stdout] [INFO] Total time:  02:49 min
+[2026-11-03 22:12:37] [build-stdout] [INFO] Finished at: 2026-11-03T22:12:37-03:00
+[2026-11-03 22:12:37] [build-stdout] [INFO] ------------------------------------------------------------------------
+Finalizing database at /Users/lucascadaval/tcc-ferramentas/db-benchmark.
+Running pre-finalize script /Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava.
+Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava: [/Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh]
+[2026-11-03 22:12:38] [build-stdout] More than 50MB of XML files found: only files with well-known names (e.g. pom.xml) will be extracted in order to save space. Set LGTM_INDEX_XML_MODE to override this behaviour.
+[2026-11-03 22:12:39] [build-stderr] Scanning for files in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava...
+[2026-11-03 22:12:39] [build-stderr] /Users/lucascadaval/tcc-ferramentas/db-benchmark: Indexing files in in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava...
+[2026-11-03 22:12:39] [build-stderr] Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava: [/Users/lucascadaval/tcc-ferramentas/codeql/xml/tools/index-files.sh, /Users/lucascadaval/tcc-ferramentas/db-benchmark/working/files-to-index17626506258925091077.list]
+[2026-11-03 22:12:40] [build-stdout] [2026-11-03 22:12:40] [build-stdout] [2026-11-03 22:12:40] [XMLExtractor] Processed 3 files in 123 ms; produced 24074 bytes of compressed TRAP
+[2026-11-03 22:12:40] [build-stdout] [2026-11-03 22:12:40] [build-stdout] 22:12:40.770 [main] INFO com.semmle.cli.SimpleExtractor.Stats -- Processed 3 files in 123 ms; produced 24074 bytes of compressed TRAP
+[2026-11-03 22:12:41] [build-stderr] Scanning for files in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava...
+[2026-11-03 22:12:41] [build-stderr] /Users/lucascadaval/tcc-ferramentas/db-benchmark: Indexing files in in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava...
+[2026-11-03 22:12:41] [build-stderr] Running command in /Users/lucascadaval/Downloads/TCC_LUCAS_CADAVAL/experimento/BenchmarkJava: [/Users/lucascadaval/tcc-ferramentas/codeql/properties/tools/index-files.sh, /Users/lucascadaval/tcc-ferramentas/db-benchmark/working/files-to-index8859142535737626043.list]
+[2026-11-03 22:12:42] [build-stdout] [2026-11-03 22:12:42] [build-stdout] [2026-11-03 22:12:42] [PropertiesExtractor] Processed 16 files in 96 ms; produced 0 bytes of compressed TRAP
+Pre-finalize script /Users/lucascadaval/tcc-ferramentas/codeql/java/tools/pre-finalize.sh completed in 5606 ms.
+Running TRAP import for CodeQL database at /Users/lucascadaval/tcc-ferramentas/db-benchmark...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 13.07 MiB; string pool: 9.53 MiB).
+TRAP import complete (12.8s).
+Finished zipping source archive (4.94 MiB).
+Successfully created database at /Users/lucascadaval/tcc-ferramentas/db-benchmark.

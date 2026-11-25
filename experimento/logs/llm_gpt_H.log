@@ -1,0 +1,17 @@
+openai/gpt-6-luna (openai/gpt-6-luna-20260922) condição H: 669 chamadas pendentes, 0 já feitas, custo anterior US$ 0.0000; preço {'prompt': '0.0000001', 'completion': '0.0000005', 'web_search': '0.01', 'input_cache_read': '0.00000001', 'input_cache_write': '0.000000125', 'overrides': [{'min_prompt_tokens': 272000, 'prompt': '0.0000002', 'completion': '0.00000075', 'input_cache_read': '0.00000002', 'input_cache_write': '0.00000025'}]}
+parâmetros: {'max_tokens': 16000, 'usage': {'include': True}, 'reasoning': {'effort': 'low'}, 'provider': {'require_parameters': True, 'allow_fallbacks': False, 'order': ['OpenAI']}, 'seed': 20261103}
+  50/669 chamadas | US$ 0.0110 | tokens entrada 51682 saída 10113 (raciocínio 5277) | erros 4 inválidas 0
+  100/669 chamadas | US$ 0.0226 | tokens entrada 105488 saída 20402 (raciocínio 10505) | erros 8 inválidas 0
+  150/669 chamadas | US$ 0.0323 | tokens entrada 153208 saída 28537 (raciocínio 14526) | erros 15 inválidas 0
+  200/669 chamadas | US$ 0.0405 | tokens entrada 195461 saída 35132 (raciocínio 16933) | erros 22 inválidas 0
+  250/669 chamadas | US$ 0.0473 | tokens entrada 233111 saída 43471 (raciocínio 21003) | erros 30 inválidas 0
+  300/669 chamadas | US$ 0.0543 | tokens entrada 284586 saída 52848 (raciocínio 25387) | erros 37 inválidas 0
+  350/669 chamadas | US$ 0.0614 | tokens entrada 332447 saída 62207 (raciocínio 30573) | erros 44 inválidas 0
+  400/669 chamadas | US$ 0.0666 | tokens entrada 377813 saída 68237 (raciocínio 32699) | erros 54 inválidas 0
+  450/669 chamadas | US$ 0.0727 | tokens entrada 411830 saída 75650 (raciocínio 35795) | erros 60 inválidas 0
+  500/669 chamadas | US$ 0.0788 | tokens entrada 458271 saída 83896 (raciocínio 39454) | erros 68 inválidas 0
+  550/669 chamadas | US$ 0.0841 | tokens entrada 506062 saída 91634 (raciocínio 42950) | erros 76 inválidas 0
+  600/669 chamadas | US$ 0.0901 | tokens entrada 557083 saída 99507 (raciocínio 46275) | erros 81 inválidas 0
+  650/669 chamadas | US$ 0.0953 | tokens entrada 594228 saída 105962 (raciocínio 49093) | erros 90 inválidas 0
+  669/669 chamadas | US$ 0.0971 | tokens entrada 601971 saída 108129 (raciocínio 50030) | erros 95 inválidas 0
+fim: 669 chamadas nesta execução; custo acumulado US$ 0.0971

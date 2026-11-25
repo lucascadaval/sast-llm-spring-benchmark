@@ -1,0 +1,25 @@
+{
+  "name": "security_audit",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "vulnerable": {"type": "boolean"},
+      "findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "cwe": {"type": "integer"},
+            "line": {"type": "integer"},
+            "justification": {"type": "string"}
+          },
+          "required": ["cwe", "line", "justification"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["vulnerable", "findings"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,17 @@
+regra,rq,modelo,condicao,n,acertos_so_A,acertos_so_B,p,J_A,J_B,dif_J,dif_J_IC95_inf,dif_J_IC95_sup,p_holm
+hierarquica_para_todos,RQ2,anthropic/claude-haiku-5.5,H,220,39,4,0.0,0.909091,0.590909,0.318182,0.236364,0.4,0.0
+exata_para_todos,RQ2,anthropic/claude-haiku-5.5,H,220,39,4,0.0,0.909091,0.590909,0.318182,0.236364,0.4,0.0
+hierarquica_para_todos,RQ1,anthropic/claude-haiku-5.5,L,220,43,33,0.301872,0.681818,0.590909,0.090909,-0.018182,0.190909,1.0
+exata_para_todos,RQ1,anthropic/claude-haiku-5.5,L,220,43,39,0.740653,0.627273,0.590909,0.036364,-0.072727,0.136364,1.0
+hierarquica_para_todos,RQ2,deepseek/deepseek-v4.1-flash,H,220,41,4,0.0,0.927273,0.590909,0.336364,0.254545,0.418182,0.0
+exata_para_todos,RQ2,deepseek/deepseek-v4.1-flash,H,220,41,4,0.0,0.927273,0.590909,0.336364,0.254545,0.418182,0.0
+hierarquica_para_todos,RQ1,deepseek/deepseek-v4.1-flash,L,220,43,38,0.656992,0.636364,0.590909,0.045455,-0.072727,0.154545,1.0
+exata_para_todos,RQ1,deepseek/deepseek-v4.1-flash,L,220,43,46,0.832258,0.563636,0.590909,-0.027273,-0.145455,0.081818,1.0
+hierarquica_para_todos,RQ2,google/gemini-3.5-flash-lite,H,220,21,3,0.000277,0.754545,0.590909,0.163636,0.090909,0.236364,0.001386
+exata_para_todos,RQ2,google/gemini-3.5-flash-lite,H,220,21,3,0.000277,0.754545,0.590909,0.163636,0.090909,0.236364,0.001386
+hierarquica_para_todos,RQ1,google/gemini-3.5-flash-lite,L,220,41,34,0.488683,0.654545,0.590909,0.063636,-0.045455,0.172727,1.0
+exata_para_todos,RQ1,google/gemini-3.5-flash-lite,L,220,41,39,0.911072,0.609091,0.590909,0.018182,-0.090909,0.127273,1.0
+hierarquica_para_todos,RQ2,openai/gpt-6-luna,H,220,29,5,3.9e-05,0.809091,0.590909,0.218182,0.136364,0.3,0.000231
+exata_para_todos,RQ2,openai/gpt-6-luna,H,220,29,5,3.9e-05,0.809091,0.590909,0.218182,0.136364,0.3,0.000231
+hierarquica_para_todos,RQ1,openai/gpt-6-luna,L,220,42,41,1.0,0.6,0.590909,0.009091,-0.1,0.118182,1.0
+exata_para_todos,RQ1,openai/gpt-6-luna,L,220,42,42,1.0,0.590909,0.590909,0.0,-0.109091,0.1,1.0

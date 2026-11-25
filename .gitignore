@@ -1,0 +1,14 @@
+.env
+*.aux
+*.log
+!experimento/logs/*.log
+*.bbl
+*.blg
+*.out
+__pycache__/
+experimento/BenchmarkJava/
+experimento/ferramentas/*
+!experimento/ferramentas/listas/
+experimento/corpus_spring/app-*/target/
+experimento/corpus_spring/testes_corpus_*.csv
+.DS_Store

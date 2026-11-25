@@ -1,0 +1,17 @@
+modelo,condicao,corpus,chamadas,tokens_entrada,tokens_saida,tokens_raciocinio,custo_usd,latencia_media_s,provedores
+anthropic/claude-haiku-5.5,H,owasp,561,1159911,299548,184420,0.2658,4.09,Anthropic
+anthropic/claude-haiku-5.5,H,spring,108,124137,44771,26521,0.0348,3.52,Anthropic
+anthropic/claude-haiku-5.5,L,owasp,660,1307985,317327,261696,0.2895,4.47,Anthropic
+anthropic/claude-haiku-5.5,L,spring,120,127575,28119,19272,0.0268,3.06,Anthropic
+deepseek/deepseek-v4.1-flash,H,owasp,561,641913,570879,496048,0.2736,8.99,DeepInfra
+deepseek/deepseek-v4.1-flash,H,spring,108,57129,116170,105046,0.052,8.18,DeepInfra
+deepseek/deepseek-v4.1-flash,L,owasp,660,704043,2695383,2665430,1.1547,24.52,DeepInfra
+deepseek/deepseek-v4.1-flash,L,spring,120,55431,293147,287314,0.126,15.02,DeepInfra
+google/gemini-3.5-flash-lite,H,owasp,561,788643,386186,321736,1.2021,2.82,Google AI Studio
+google/gemini-3.5-flash-lite,H,spring,108,62904,67376,58233,0.1873,2.82,Google AI Studio
+google/gemini-3.5-flash-lite,L,owasp,660,865620,475668,448914,1.4489,3.08,Google AI Studio
+google/gemini-3.5-flash-lite,L,spring,120,60675,61160,56791,0.1711,2.57,Google AI Studio
+openai/gpt-6-luna,H,owasp,561,649986,111270,51683,0.097,3.84,OpenAI
+openai/gpt-6-luna,H,spring,108,58413,16242,6847,0.014,3.27,OpenAI
+openai/gpt-6-luna,L,owasp,660,720120,238508,204984,0.1726,6.05,OpenAI
+openai/gpt-6-luna,L,spring,120,59046,21547,15570,0.0167,3.93,OpenAI
